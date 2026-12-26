@@ -1,0 +1,121 @@
+[
+ {
+  "id": "c12-q081",
+  "ch": 12,
+  "num": 81,
+  "stem": "痴呆是指",
+  "options": [
+   "智能障碍",
+   "意识障碍",
+   "失语症",
+   "失用症",
+   "失认症"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q082",
+  "ch": 12,
+  "num": 82,
+  "stem": "引起神经原纤维缠结的主要原因是",
+  "options": [
+   "淀粉样物质沉积",
+   "τ 蛋白过度磷酸化",
+   "早老蛋白基因突变",
+   "巨球蛋白基因突变",
+   "Prion 感染"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q083",
+  "ch": 12,
+  "num": 83,
+  "stem": "不属于Alzheimer 病的病理变化是",
+  "options": [
+   "Hirano 小体",
+   "神经原纤维缠结",
+   "颗粒空泡变性",
+   "神经细胞胞浆及神经毡空泡形成",
+   "老年斑"
+  ],
+  "answer": "D",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q084",
+  "ch": 12,
+  "num": 84,
+  "stem": "老年斑的主要成分是",
+  "options": [
+   "微丝蛋白",
+   "微管蛋白",
+   "β 淀粉样物质",
+   "胶质纤维酸性蛋白",
+   "S100 蛋白"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q085",
+  "ch": 12,
+  "num": 85,
+  "stem": "Parkinson 病脑损害的部位是",
+  "options": [
+   "大脑皮质",
+   "基底节",
+   "纹状体黑质",
+   "小脑",
+   "脊髓"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q086",
+  "ch": 12,
+  "num": 86,
+  "stem": "Parkinson 病的特征性病理变化是",
+  "options": [
+   "黑质多巴胺细胞脱失",
+   "额颞叶萎缩",
+   "壳核神经元脱失",
+   "大脑皮质神经元丧失",
+   "脊髓前角运动神经元减少"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q087",
+  "ch": 12,
+  "num": 87,
+  "stem": "最常见的神经系统真菌感染性疾病是",
+  "options": [
+   "曲菌",
+   "毛霉菌",
+   "放线菌",
+   "新型隐球菌",
+   "白色念珠菌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c05-q121",
+  "ch": 5,
+  "num": 121,
+  "stem": "符合先天性心脏病的描述是",
+  "options": [
+   "血流自左向右分流组不发生紫绀",
+   "妊娠早期预防病毒感染可降低其发病率",
+   "室间隔缺损、房间隔缺损、动脉导管未闭少见",
+   "无紫绀的先天性心脏病对胎儿健康影响不大",
+   "亚急性感染性心内膜炎和肺炎是少见的并发症"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q122",
+  "ch": 5,
+  "num": 122,
+  "stem": "Fallot 四联症所不具备的是",
+  "options": [
+   "肺动脉流出道狭窄",
+   "右心室肥大",
+   "房间隔缺损",
+   "高位室间隔缺损，伴室间隔膜部缺损",
+   "主动脉右移"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q123",
+  "ch": 5,
+  "num": 123,
+  "stem": "不符合室间隔缺损的描述是",
+  "options": [
+   "血流自右向左分流",
+   "室间隔膜部缺损最多见",
+   "左第三肋间闻响亮的收缩期杂音",
+   "可出现传导阻滞",
+   "晚期可发生肺小动脉硬化"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q124",
+  "ch": 5,
+  "num": 124,
+  "stem": "不符合房间隔缺损的描述是",
+  "options": [
+   "多为第二房间隔缺损",
+   "血流自左心房向右心房分流",
+   "缺损较大者、导致右心室肥大",
+   "可导致肺动脉高压",
+   "可合并二尖瓣裂缺"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": true,
+  "disputedNote": "修正版圈出 124.B 并有箭头指向 115.E，含义不明"
+ },
+ {
+  "id": "c05-q125",
+  "ch": 5,
+  "num": 125,
+  "stem": "不符合幼年型主动脉缩窄的描述是",
+  "options": [
+   "动脉导管前的主动脉峡部狭窄",
+   "常合并动脉导管开放",
+   "右心室肥大",
+   "下肢不发生紫绀",
+   "肺动脉血可进入降主动脉"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q126",
+  "ch": 5,
+  "num": 126,
+  "stem": "不符合成人型主动脉缩窄的描述是",
+  "options": [
+   "动脉导管后的主动脉峡部狭窄",
+   "狭窄程度一般较轻",
+   "胸主动脉与腹主动脉之间存在较高压差",
+   "主动脉弓与降主动脉的分支之间可形成侧支循环",
+   "下肢有紫绀"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q127",
+  "ch": 5,
+  "num": 127,
+  "stem": "自右向左分流（青紫型）的先天性心脏病是",
+  "options": [
+   "房间隔缺损",
+   "动脉导管未闭",
+   "肺动脉狭窄",
+   "法洛四联症",
+   "室间隔缺损"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q128",
+  "ch": 5,
+  "num": 128,
+  "stem": "无分流型先天性心脏病是",
+  "options": [
+   "房间隔缺损",
+   "动脉导管未闭",
+   "肺动脉狭窄",
+   "法洛四联症",
+   "室间隔缺损"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q129",
+  "ch": 5,
+  "num": 129,
+  "stem": "孤立性心肌炎时，心肌间质的肉芽肿不含有",
+  "options": [
+   "干酪样坏死",
+   "淋巴细胞",
+   "单核细胞",
+   "多核巨细胞",
+   "嗜酸性粒细胞"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q130",
+  "ch": 5,
+  "num": 130,
+  "stem": "属于特发性心肌炎的是",
+  "options": [
+   "弓形体性心肌炎",
+   "风湿性心肌炎",
+   "病毒性心肌炎",
+   "细菌性心肌炎",
+   "孤立性心肌炎"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q131",
+  "ch": 5,
+  "num": 131,
+  "stem": "细菌毒素引起的心肌炎是",
+  "options": [
+   "葡萄球菌性心肌炎",
+   "链球菌性心肌炎",
+   "肺炎双球菌性心肌炎",
+   "脑膜炎双球菌性心肌炎",
+   "白喉性心肌炎"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q132",
+  "ch": 5,
+  "num": 132,
+  "stem": "特发性心肌炎是",
+  "options": [
+   "弓形体性心肌炎",
+   "原因不明的心肌炎",
+   "病毒性心肌炎",
+   "细菌性心肌炎",
+   "风湿性心肌炎"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q133",
+  "ch": 5,
+  "num": 133,
+  "stem": "弓形虫性心肌炎的主要诊断依据是",
+  "options": [
+   "心肌细胞变性坏死",
+   "淋巴细胞浸润",
+   "中性粒细胞浸润",
+   "弓形虫包囊",
+   "纤维组织增生"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q134",
+  "ch": 5,
+  "num": 134,
+  "stem": "不属于免疫反应性心肌炎的是",
+  "options": [
+   "类风湿性心肌炎",
+   "风湿性心肌炎",
+   "特发性心肌炎",
+   "红斑狼疮性心肌炎",
+   "药物性心肌炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q135",
+  "ch": 5,
+  "num": 135,
+  "stem": "病毒性心肌炎的主要诊断依据是",
+  "options": [
+   "心肌细胞变性坏死",
+   "淋巴细胞浸润",
+   "中性粒细胞浸润",
+   "心肌活检组织病毒基因检查阳性",
+   "纤维组织增生"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q136",
+  "ch": 5,
+  "num": 136,
+  "stem": "病毒性心肌炎的常见病原体是",
+  "options": [
+   "腺病毒",
+   "巨细胞病毒",
+   "麻疹病毒和腮腺炎病毒",
+   "乙型脑炎病毒和脊髓灰质炎病毒",
+   "柯萨奇病毒和埃可病毒"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q137",
+  "ch": 5,
+  "num": 137,
+  "stem": "高血压可引起",
+  "options": [
+   "假性动脉瘤",
+   "蜿蜒状动脉瘤",
+   "夹层动脉瘤",
+   "多发性微动脉瘤",
+   "侵蚀性动脉瘤"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q138",
+  "ch": 5,
+  "num": 138,
+  "stem": "不符合梅毒性主动脉炎的描述是",
+  "options": [
+   "引起升主动脉内膜粗糙不平",
+   "引起主动脉中膜树胶肿形成",
+   "引起冠状动脉开口部狭窄",
+   "引起主动脉瓣粘连狭窄",
+   "引起主动脉瓣口扩大"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q139",
+  "ch": 5,
+  "num": 139,
+  "stem": "不引起纤维素样坏死的动脉炎是",
+  "options": [
+   "结节性多动脉炎",
+   "风湿性动脉炎",
+   "梅毒性主动脉炎",
+   "狼疮动脉炎",
+   "Wegener 肉芽肿性动脉炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q140",
+  "ch": 5,
+  "num": 140,
+  "stem": "不符合血栓闭塞性脉管炎的描述是",
+  "options": [
+   "多累及下肢中等动脉和静脉",
+   "绝大多数发生于女性",
+   "动脉壁纤维素样坏死，伴有炎性细胞浸润",
+   "伴有血栓形成及机化",
+   "与吸烟关系密切"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q141",
+  "ch": 5,
+  "num": 141,
+  "stem": "颞动脉炎的病变特点是",
+  "options": [
+   "动脉壁内糖原沉积",
+   "动脉壁粘液样变性",
+   "动脉壁内脂类物质沉积",
+   "动脉壁纤维素样坏死",
+   "动脉壁形成多核巨细胞和类上皮细胞的肉芽肿"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q142",
+  "ch": 5,
+  "num": 142,
+  "stem": "结节性多动脉炎的病理特点是",
+  "options": [
+   "动脉壁内糖原沉积",
+   "动脉壁粘液样变性",
+   "动脉壁内脂类物质沉积",
+   "动脉壁纤维素样坏死及炎细胞浸润",
+   "动脉壁形成多核巨细胞和类上皮细胞的肉芽肿"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q143",
+  "ch": 5,
+  "num": 143,
+  "stem": "Marfan 综合征的病变特点是",
+  "options": [
+   "动脉壁玻璃样变性",
+   "主动脉中膜粘液样变性及坏死，弹性纤维断裂缺失",
+   "动脉壁内脂类物质沉积",
+   "动脉壁纤维素样坏死及炎细胞浸润",
+   "动脉壁形成多核巨细胞和类上皮细胞的肉芽肿"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q144",
+  "ch": 5,
+  "num": 144,
+  "stem": "血管外伤可引起",
+  "options": [
+   "假性动脉瘤",
+   "蜿蜒状动脉瘤",
+   "夹层动脉瘤",
+   "多发性微动脉瘤",
+   "侵蚀性动脉瘤"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q145",
+  "ch": 5,
+  "num": 145,
+  "stem": "Marfan 综合征可引起",
+  "options": [
+   "假性动脉瘤",
+   "蜿蜒状动脉瘤",
+   "夹层动脉瘤",
+   "多发性微动脉瘤",
+   "侵蚀性动脉瘤"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q146",
+  "ch": 5,
+  "num": 146,
+  "stem": "慢性空洞性肺结核可引起",
+  "options": [
+   "假性动脉瘤",
+   "蜿蜒状动脉瘤",
+   "夹层动脉瘤",
+   "多发性微动脉瘤",
+   "侵蚀性动脉瘤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q147",
+  "ch": 5,
+  "num": 147,
+  "stem": "尿毒症引起的心包炎可表现为",
+  "options": [
+   "出血性心包炎",
+   "化脓性心包炎",
+   "浆液性心包炎",
+   "纤维素性心包炎",
+   "肉芽肿性心包炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q148",
+  "ch": 5,
+  "num": 148,
+  "stem": "结核性心包炎的特征性病理变化是",
+  "options": [
+   "浆液渗出",
+   "伴有出血",
+   "纤维蛋白渗出",
+   "心包粘连",
+   "肉芽肿形成"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q149",
+  "ch": 5,
+  "num": 149,
+  "stem": "不符合心脏肿瘤的特点是",
+  "options": [
+   "原发性肿瘤罕见",
+   "转移性肿瘤多见",
+   "粘液瘤最常见",
+   "横纹肌瘤较常见",
+   "可发生恶性间皮瘤"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q150",
+  "ch": 5,
+  "num": 150,
+  "stem": "引起缩窄性心包炎的最常见原因是",
+  "options": [
+   "风湿性心包炎",
+   "狼疮性心包炎",
+   "结核性心包炎",
+   "病毒性心包炎",
+   "尿毒症性心包炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q151",
+  "ch": 5,
+  "num": 151,
+  "stem": "非感染性心包炎是",
+  "options": [
+   "化脓性心包炎",
+   "真菌性心包炎",
+   "结核性心包炎",
+   "病毒性心包炎",
+   "尿毒症性心包炎"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q152",
+  "ch": 5,
+  "num": 152,
+  "stem": "肿瘤性心包炎的特征性病理变化是",
+  "options": [
+   "浆液渗出",
+   "伴有出血",
+   "纤维蛋白渗出",
+   "可见肿瘤细胞",
+   "肉芽肿形成"
+  ],
+  "answer": "D",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q153",
+  "ch": 5,
+  "num": 153,
+  "stem": "verrucous endocartis",
+  "options": [
+   "风湿性心肌炎",
+   "风湿性心内膜炎",
+   "疣状心内膜炎",
+   "风湿性心外膜炎",
+   "风湿性全心炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q154",
+  "ch": 5,
+  "num": 154,
+  "stem": "mitral stenosis",
+  "options": [
+   "二尖瓣狭窄",
+   "二尖瓣关闭不全",
+   "主动脉瓣狭窄",
+   "主动脉瓣关闭不全",
+   "心瓣膜病"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q155",
+  "ch": 5,
+  "num": 155,
+  "stem": "malignant hypertension",
+  "options": [
+   "良性高血压",
+   "恶性高血压",
+   "临界性高血压",
+   "良性增生",
+   "恶性增生"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q156",
+  "ch": 5,
+  "num": 156,
+  "stem": "atheroma",
+  "options": [
+   "粥样硬化",
+   "脂纹",
+   "动脉瘤",
+   "粥瘤",
+   "硬化"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q157",
+  "ch": 5,
+  "num": 157,
+  "stem": "stable angina pectoris",
+  "options": [
+   "心肌梗死",
+   "内膜下心肌梗死",
+   "心绞痛",
+   "变异性心绞痛",
+   "稳定性心绞痛"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q158",
+  "ch": 5,
+  "num": 158,
+  "stem": "idiopathic myocarditisa",
+  "options": [
+   "寄生虫性心肌炎",
+   "细菌性心包炎",
+   "原发性心肌病",
+   "特发性心肌炎",
+   "扩张性心肌病"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q159",
+  "ch": 5,
+  "num": 159,
+  "stem": "hypertrophic cardiomyopathy",
+  "options": [
+   "扩张性心肌病",
+   "特发性心肌炎",
+   "肥厚性心肌病",
+   "缩窄性心包炎",
+   "限制性心肌病"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c05-q160",
+  "ch": 5,
+  "num": 160,
+  "stem": "tetralogy of Fallot",
+  "options": [
+   "室间隔缺损",
+   "房间隔缺损",
+   "动脉导管开放",
+   "法洛四联症",
+   "主动脉狭窄"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

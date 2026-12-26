@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c13-q121",
+  "ch": 13,
+  "num": 121,
+  "stem": "日本血吸虫虫卵可引起",
+  "options": [
+   "皮炎",
+   "嗜酸性脓肿和假结核结节",
+   "肠系膜静脉及门静脉炎",
+   "肺炎",
+   "胆管炎"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q122",
+  "ch": 13,
+  "num": 122,
+  "stem": "日本血吸虫尾蚴可引起",
+  "options": [
+   "皮炎",
+   "嗜酸性脓肿和假结核结节",
+   "肠系膜静脉及门静脉炎",
+   "肺炎",
+   "胆管炎"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q123",
+  "ch": 13,
+  "num": 123,
+  "stem": "日本血吸虫成虫可引起",
+  "options": [
+   "皮炎",
+   "嗜酸性脓肿和假结核结节",
+   "肠系膜静脉及门静脉炎",
+   "肺炎",
+   "胆管炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q124",
+  "ch": 13,
+  "num": 124,
+  "stem": "日本血吸虫童虫可引起",
+  "options": [
+   "皮炎",
+   "嗜酸性脓肿和假结核结节",
+   "肠系膜静脉及门静脉炎",
+   "多器官点状出血",
+   "胆管炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q125",
+  "ch": 13,
+  "num": 125,
+  "stem": "日本血吸虫虫卵结节的形成属于",
+  "options": [
+   "Ⅰ型超敏反应",
+   "Ⅱ型超敏反应",
+   "Ⅲ型超敏反应",
+   "Ⅳ型超敏反应",
+   "以上都不是"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q126",
+  "ch": 13,
+  "num": 126,
+  "stem": "引起急性血吸虫病的主要是",
+  "options": [
+   "虫卵",
+   "毛蚴",
+   "尾蚴",
+   "童虫",
+   "成虫"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q127",
+  "ch": 13,
+  "num": 127,
+  "stem": "不符合急性血吸虫病的描述是",
+  "options": [
+   "起病急骤",
+   "发热",
+   "肝脾肿大",
+   "腹泻",
+   "血中中性粒细胞升高"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q128",
+  "ch": 13,
+  "num": 128,
+  "stem": "血吸虫性肝硬化的病变特点是",
+  "options": [
+   "结节大小一致，纤维间隔薄而均匀",
+   "结节大小不一，纤维间隔厚而不匀",
+   "肝脏呈深绿色",
+   "大量假小叶形成",
+   "汇管区虫卵沉积，纤维组织增生"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q129",
+  "ch": 13,
+  "num": 129,
+  "stem": "艾滋病的病原体是",
+  "options": [
+   "HIV",
+   "HCV",
+   "HBV",
+   "HPV",
+   "CMV"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q130",
+  "ch": 13,
+  "num": 130,
+  "stem": "人类免疫缺陷病毒（HIV）属于",
+  "options": [
+   "DNA 病毒",
+   "缺陷病毒",
+   "逆转录病毒",
+   "肠道病毒",
+   "肿瘤病毒"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q131",
+  "ch": 13,
+  "num": 131,
+  "stem": "HIV 病毒主要感染",
+  "options": [
+   "B 细胞",
+   "T 细胞",
+   "NK 细胞",
+   "T8 细胞",
+   "T4 细胞和单核巨噬细胞"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q132",
+  "ch": 13,
+  "num": 132,
+  "stem": "与HIV 病毒包鞘的GP120 蛋白具有高度亲和力的淋巴细胞表面分子是",
+  "options": [
+   "TCR",
+   "CD3",
+   "CD4",
+   "CD8",
+   "CD28"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q133",
+  "ch": 13,
+  "num": 133,
+  "stem": "不符合艾滋病传播途径的是",
+  "options": [
+   "接吻传播",
+   "母婴传播",
+   "输血传播",
+   "异性性交传播",
+   "同性恋性交传播"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q134",
+  "ch": 13,
+  "num": 134,
+  "stem": "艾滋病传播途径的是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "接触传播",
+   "性传播",
+   "蚊虫传播"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q135",
+  "ch": 13,
+  "num": 135,
+  "stem": "艾滋病免疫缺陷的主要原因是",
+  "options": [
+   "吞噬细胞功能障碍",
+   "B 细胞功能障碍",
+   "补体缺陷",
+   "T4 细胞大量减少",
+   "T8 细胞大量减少"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q136",
+  "ch": 13,
+  "num": 136,
+  "stem": "HIV 感染最常用的实验室检查方法是",
+  "options": [
+   "酶联免疫吸附法",
+   "免疫荧光检查",
+   "放射免疫测定法",
+   "免疫印迹检测法",
+   "放射免疫沉淀法"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q137",
+  "ch": 13,
+  "num": 137,
+  "stem": "艾滋病患者外周血的T4 细胞",
+  "options": [
+   "＜200/μl",
+   "＜400/μl",
+   "＜600/μl",
+   "＜800/μl",
+   "＜1000/μl"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q138",
+  "ch": 13,
+  "num": 138,
+  "stem": "艾滋病最常见的肺部感染是",
+  "options": [
+   "曲菌感染",
+   "新形隐球菌感染",
+   "巨细胞病毒感染",
+   "卡氏肺孢子虫感染",
+   "白色念珠菌感染"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q139",
+  "ch": 13,
+  "num": 139,
+  "stem": "艾滋病最常见的恶性肿瘤是",
+  "options": [
+   "鳞状细胞癌",
+   "腺癌",
+   "未分化癌",
+   "恶性淋巴瘤",
+   "Kaposi 肉瘤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q140",
+  "ch": 13,
+  "num": 140,
+  "stem": "晚期艾滋病患者淋巴结的病变是",
+  "options": [
+   "淋巴滤泡增生",
+   "副皮质区淋巴细胞增生",
+   "窦组织细胞增生",
+   "淋巴细胞消失殆尽",
+   "淋巴结结构正常"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q141",
+  "ch": 13,
+  "num": 141,
+  "stem": "Kaposi 肉瘤是",
+  "options": [
+   "血管内皮起源的恶性肿瘤",
+   "纤维组织起源的恶性肿瘤",
+   "横纹肌起源的恶性肿瘤",
+   "淋巴细胞起源的恶性肿瘤",
+   "平滑肌起源的恶性肿瘤"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q142",
+  "ch": 13,
+  "num": 142,
+  "stem": "艾滋病机会性感染的特点是",
+  "options": [
+   "单一病原体感染",
+   "单一器官受累",
+   "感染易于控制",
+   "多病原、多器官、多系统受累",
+   "炎症反应典型"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q143",
+  "ch": 13,
+  "num": 143,
+  "stem": "不符合艾滋病机会性感染的特点是",
+  "options": [
+   "多种病原体感染",
+   "多器官受累",
+   "感染易于控制",
+   "多系统受累",
+   "出现复杂的临床表现"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q144",
+  "ch": 13,
+  "num": 144,
+  "stem": "不符合艾滋病机会性感染的特点是",
+  "options": [
+   "单一病原体感染",
+   "多器官受累",
+   "感染不易控制",
+   "多系统受累",
+   "出现复杂的临床表现"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q145",
+  "ch": 13,
+  "num": 145,
+  "stem": "在梅毒病变中，浸润的炎细胞主要是",
+  "options": [
+   "中性粒细胞",
+   "嗜酸粒细胞",
+   "淋巴细胞及浆细胞",
+   "肥大细胞",
+   "巨噬细胞"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q146",
+  "ch": 13,
+  "num": 146,
+  "stem": "第一期梅毒的特征病变是",
+  "options": [
+   "树胶肿形成",
+   "主动脉瘤形成",
+   "梅毒疹",
+   "外生殖器硬性下疳",
+   "脊髓痨"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q147",
+  "ch": 13,
+  "num": 147,
+  "stem": "引起口腔鹅口疮的真菌为",
+  "options": [
+   "放线菌",
+   "曲菌",
+   "毛霉菌",
+   "念珠菌",
+   "隐球菌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q148",
+  "ch": 13,
+  "num": 148,
+  "stem": "不符合淋病的描述是",
+  "options": [
+   "性交传播",
+   "常为急性化脓性炎",
+   "多累及泌尿生殖道",
+   "可引起尿道狭窄",
+   "与盆腔炎症性疾病无关"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q149",
+  "ch": 13,
+  "num": 149,
+  "stem": "深部真菌病不易发生于",
+  "options": [
+   "恶性肿瘤患者",
+   "长期使用广谱抗生素患者",
+   "糖尿病患者",
+   "使用免疫抑制药物患者",
+   "免疫功能正常者"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q150",
+  "ch": 13,
+  "num": 150,
+  "stem": "不符合白色念珠菌感染的描述是",
+  "options": [
+   "多为内源性感染",
+   "常形成白色假膜",
+   "病变中可见芽生孢子和假菌丝",
+   "多发生在消化道、呼吸道、泌尿生殖道",
+   "消化道以直肠病变多见"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q151",
+  "ch": 13,
+  "num": 151,
+  "stem": "不符合曲菌病的描述是",
+  "options": [
+   "多经呼吸道感染",
+   "可引起支气管炎",
+   "可引起支气管肺炎",
+   "大量菌丝聚集形成曲菌团",
+   "曲菌丝有隔，呈直角分支"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q152",
+  "ch": 13,
+  "num": 152,
+  "stem": "不符合隐球菌病的描述是",
+  "options": [
+   "主要经呼吸道传播",
+   "在肺内引起原发病灶",
+   "经血道播散到脑和脑膜",
+   "引起隐球菌性脑膜炎",
+   "病变中异物巨细胞内可见菌丝"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q153",
+  "ch": 13,
+  "num": 153,
+  "stem": "tuberculoma",
+  "options": [
+   "结核病",
+   "结核瘤",
+   "结核结节",
+   "结核空洞",
+   "结核肉芽肿"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q154",
+  "ch": 13,
+  "num": 154,
+  "stem": "leprosy",
+  "options": [
+   "伤寒",
+   "痢疾",
+   "梅毒",
+   "麻风",
+   "淋病"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q155",
+  "ch": 13,
+  "num": 155,
+  "stem": "gonorrhea",
+  "options": [
+   "伤寒",
+   "痢疾",
+   "梅毒",
+   "麻风",
+   "淋病"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q156",
+  "ch": 13,
+  "num": 156,
+  "stem": "syphilis",
+  "options": [
+   "伤寒",
+   "痢疾",
+   "梅毒",
+   "麻风",
+   "淋病"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q157",
+  "ch": 13,
+  "num": 157,
+  "stem": "typhoid fever",
+  "options": [
+   "伤寒",
+   "痢疾",
+   "梅毒",
+   "麻风",
+   "淋病"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q158",
+  "ch": 13,
+  "num": 158,
+  "stem": "schistosomiasis",
+  "options": [
+   "血吸虫病",
+   "阿米巴病",
+   "曲菌病",
+   "念珠菌病",
+   "隐球菌病"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q159",
+  "ch": 13,
+  "num": 159,
+  "stem": "meningitis",
+  "options": [
+   "脑炎",
+   "脑膜炎",
+   "脊髓灰质炎",
+   "脑疝",
+   "脑病"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q160",
+  "ch": 13,
+  "num": 160,
+  "stem": "encephalitis",
+  "options": [
+   "脑炎",
+   "脑膜炎",
+   "脊髓灰质炎",
+   "脑疝",
+   "脑病"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

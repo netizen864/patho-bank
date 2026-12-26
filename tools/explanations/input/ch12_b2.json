@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c12-q041",
+  "ch": 12,
+  "num": 41,
+  "stem": "流行性乙型脑炎的病变，下列哪个部位最为轻微？",
+  "options": [
+   "大脑皮质",
+   "基底节",
+   "丘脑",
+   "中脑",
+   "脊髓"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q042",
+  "ch": 12,
+  "num": 42,
+  "stem": "流行性乙型脑炎属于",
+  "options": [
+   "化脓性炎症",
+   "变质性炎症",
+   "纤维素性炎症",
+   "浆液性炎症",
+   "肉芽肿性炎症"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q043",
+  "ch": 12,
+  "num": 43,
+  "stem": "流行性乙型脑炎的主要病理变化是",
+  "options": [
+   "神经细胞变性坏死",
+   "蛛网膜下腔积脓",
+   "肉芽肿形成",
+   "微小动脉瘤形成",
+   "脑疝形成"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q044",
+  "ch": 12,
+  "num": 44,
+  "stem": "流行性乙型脑炎的主要侵犯部位是",
+  "options": [
+   "脊髓灰质",
+   "延脑",
+   "小脑",
+   "大脑灰质及神经核团",
+   "神经节"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q045",
+  "ch": 12,
+  "num": 45,
+  "stem": "符合流行性乙型脑炎的描述是",
+  "options": [
+   "经呼吸道传播",
+   "冬春发病",
+   "可发生华弗综合征",
+   "可引起智力低下",
+   "克氏症阳性"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q046",
+  "ch": 12,
+  "num": 46,
+  "stem": "不符合流行性乙型脑炎的描述是",
+  "options": [
+   "大脑内有软化灶形成",
+   "小血管周淋巴细胞和单核细胞套袖状浸润",
+   "大脑神经元变性坏死",
+   "蛛网膜下腔大量白细胞",
+   "小胶质细胞结节形成"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q047",
+  "ch": 12,
+  "num": 47,
+  "stem": "流行性乙型脑炎的病原体属于",
+  "options": [
+   "RNA 病毒",
+   "细菌",
+   "真菌",
+   "支原体",
+   "DNA 病毒"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q048",
+  "ch": 12,
+  "num": 48,
+  "stem": "流行性乙型脑炎的传播途径是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "经血液传播",
+   "性传播",
+   "蚊虫传播"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q049",
+  "ch": 12,
+  "num": 49,
+  "stem": "流行性乙型脑炎的患者多为",
+  "options": [
+   "男性",
+   "女性",
+   "儿童",
+   "成人",
+   "老人"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q050",
+  "ch": 12,
+  "num": 50,
+  "stem": "不符合流行性乙型脑炎的临床表现是",
+  "options": [
+   "嗜睡",
+   "昏迷",
+   "角弓反张",
+   "头痛",
+   "呕吐"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q051",
+  "ch": 12,
+  "num": 51,
+  "stem": "不符合流行性乙型脑炎的预后的描述是",
+  "options": [
+   "可引起痴呆",
+   "可引起语言障碍",
+   "可引起智力低下",
+   "可引起脑积水",
+   "可引起肢体瘫痪"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q052",
+  "ch": 12,
+  "num": 52,
+  "stem": "有关急性暴发性流行性脑脊髓膜炎的描述，哪项不正确？",
+  "options": [
+   "起病急，进展快，死亡率高",
+   "脑膜病变重",
+   "常伴中毒性休克和DIC",
+   "由脑膜炎双球菌释放的内毒素所致",
+   "常伴肾上腺皮质出血和功能衰竭"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q053",
+  "ch": 12,
+  "num": 53,
+  "stem": "有关暴发性脊髓脑膜炎时的临床病理表现的描述，哪一项是错误的？",
+  "options": [
+   "皮肤粘膜广泛淤点及淤斑",
+   "双侧肾上腺广泛出血",
+   "蛛网膜下腔充满脓性渗出物",
+   "起病急骤，高热，头痛，呕吐",
+   "伴有周围循环衰竭"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q054",
+  "ch": 12,
+  "num": 54,
+  "stem": "不符合流行性脑脊髓膜炎的临床表现是",
+  "options": [
+   "颈强直",
+   "脑脊液淋巴细胞增多",
+   "角弓反张",
+   "头痛",
+   "呕吐"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q055",
+  "ch": 12,
+  "num": 55,
+  "stem": "不符合流行性脑脊髓膜炎的预后的是",
+  "options": [
+   "大多可痊愈",
+   "可引起脑积水",
+   "可引起面神经麻痹",
+   "常引起智力低下",
+   "可引起耳聋"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q056",
+  "ch": 12,
+  "num": 56,
+  "stem": "流行性脑脊髓膜炎的病原体属于",
+  "options": [
+   "RNA 病毒",
+   "细菌",
+   "真菌",
+   "支原体",
+   "DNA 病毒"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q057",
+  "ch": 12,
+  "num": 57,
+  "stem": "流行性脊髓脑膜炎的主要病理变化是",
+  "options": [
+   "软化灶形成",
+   "神经细胞变性坏死",
+   "淋巴细胞血管周围套状浸润",
+   "蛛网膜下腔积脓",
+   "小胶质细胞结节状增生"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q058",
+  "ch": 12,
+  "num": 58,
+  "stem": "流行性脑脊髓膜炎属于",
+  "options": [
+   "变质性炎症",
+   "增生性炎症",
+   "化脓性炎症",
+   "浆液性炎症",
+   "肉芽肿性炎症"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q059",
+  "ch": 12,
+  "num": 59,
+  "stem": "流行性脑脊髓膜炎主要侵犯",
+  "options": [
+   "硬脑膜外",
+   "硬脑膜",
+   "软脑膜",
+   "大脑皮质",
+   "蛛网膜和软脑膜"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q060",
+  "ch": 12,
+  "num": 60,
+  "stem": "导致脑疝的大脑疾病是",
+  "options": [
+   "流行性乙型脑炎",
+   "脑水肿",
+   "脑出血",
+   "脑内肿瘤",
+   "以上都可能"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q061",
+  "ch": 12,
+  "num": 61,
+  "stem": "流行性脑脊髓膜炎一般不引起",
+  "options": [
+   "皮肤、粘膜有出血点和瘀斑",
+   "脑软化灶形成",
+   "脑疝形成",
+   "高热、头痛、呕吐",
+   "脑膜刺激症明显"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q062",
+  "ch": 12,
+  "num": 62,
+  "stem": "不符合流行性脑脊髓膜炎的描述是",
+  "options": [
+   "引起脑膜刺激症",
+   "引起颅内压升高症状",
+   "引起脑脊液浑浊或脓样",
+   "引起神经细胞变性坏死",
+   "引起皮肤瘀点和瘀斑"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q063",
+  "ch": 12,
+  "num": 63,
+  "stem": "流行性脑脊髓膜炎的病变最明显的部位是",
+  "options": [
+   "脑底部脑膜",
+   "脑顶部脑膜",
+   "大脑灰质",
+   "脊髓灰质前角",
+   "大脑白质"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q064",
+  "ch": 12,
+  "num": 64,
+  "stem": "小儿麻痹症病变主要累及",
+  "options": [
+   "脊髓前角运动神经元",
+   "脊髓后角感觉神经元",
+   "延髓神经核团",
+   "脑干神经核团",
+   "大脑灰质神经元"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q065",
+  "ch": 12,
+  "num": 65,
+  "stem": "脊髓灰质炎的病变最重的部位是",
+  "options": [
+   "脊髓腰膨大",
+   "脊髓颈膨大",
+   "延髓",
+   "脑干",
+   "大脑"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q066",
+  "ch": 12,
+  "num": 66,
+  "stem": "脊髓灰质炎最主要的传播途径是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "经血液传播",
+   "性传播",
+   "蚊虫传播"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q067",
+  "ch": 12,
+  "num": 67,
+  "stem": "脊髓灰质炎的病原体属于",
+  "options": [
+   "RNA 病毒",
+   "细菌",
+   "真菌",
+   "支原体",
+   "DNA 病毒"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q068",
+  "ch": 12,
+  "num": 68,
+  "stem": "脊髓灰质炎病变最轻的部位是",
+  "options": [
+   "脊髓腰膨大",
+   "脊髓颈膨大",
+   "延髓",
+   "脑桥",
+   "大脑皮质"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q069",
+  "ch": 12,
+  "num": 69,
+  "stem": "脊髓灰质炎引起下肢麻痹主要是由于",
+  "options": [
+   "充血水肿",
+   "胶质瘢痕形成",
+   "小胶质细胞增生",
+   "运动神经元变性坏死",
+   "中性粒细胞浸润"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q070",
+  "ch": 12,
+  "num": 70,
+  "stem": "脊髓灰质炎病毒感染的大多数表现为",
+  "options": [
+   "隐性感染",
+   "轻型",
+   "非麻痹型",
+   "麻痹型",
+   "显性感染"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q071",
+  "ch": 12,
+  "num": 71,
+  "stem": "引起死亡的脊髓灰质炎类型是",
+  "options": [
+   "隐性感染",
+   "顿挫型",
+   "非麻痹型",
+   "脊髓型",
+   "延髓型"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q072",
+  "ch": 12,
+  "num": 72,
+  "stem": "狂犬病的特征性病变是",
+  "options": [
+   "小胶质细胞增生",
+   "脑水肿",
+   "神经细胞胞浆内出现Negri 小体",
+   "神经细胞变性、坏死",
+   "血管周淋巴细胞为主的炎细胞浸润"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q073",
+  "ch": 12,
+  "num": 73,
+  "stem": "Negri 小体内含有的病毒颗粒是",
+  "options": [
+   "单纯疱疹病毒",
+   "乳头瘤病毒",
+   "狂犬病病毒",
+   "巨细胞病毒",
+   "麻疹病毒"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q074",
+  "ch": 12,
+  "num": 74,
+  "stem": "引起海绵状脑病的病原体是",
+  "options": [
+   "DNA 病毒",
+   "RNA 病毒",
+   "慢病毒",
+   "朊蛋白",
+   "逆转录病毒"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q075",
+  "ch": 12,
+  "num": 75,
+  "stem": "不符合朊蛋白的描述是",
+  "options": [
+   "PrPc 是神经元的跨膜蛋白",
+   "PrPsc 是β 折叠构型的PrP",
+   "PrPsc 具有感染性",
+   "PrPsc 可被蛋白酶消化",
+   "PrPsc 可被漂白粉消毒"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q076",
+  "ch": 12,
+  "num": 76,
+  "stem": "人类Prion 病的病变特点是",
+  "options": [
+   "神经细胞固缩",
+   "噬神经细胞现象",
+   "神经细胞卫星现象",
+   "神经细胞红色变性",
+   "神经细胞胞浆及神经毡空泡形成"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q077",
+  "ch": 12,
+  "num": 77,
+  "stem": "Alzheimer 病常发生于",
+  "options": [
+   "30 岁以后",
+   "40 岁以后",
+   "50 岁以后",
+   "60 岁以后",
+   "70 岁以后"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q078",
+  "ch": 12,
+  "num": 78,
+  "stem": "老年人最常见的神经变性疾病是",
+  "options": [
+   "Alzheimer 病",
+   "Pick 病",
+   "Lewy body 病",
+   "Parkinson 病",
+   "肌萎缩性侧索硬化"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q079",
+  "ch": 12,
+  "num": 79,
+  "stem": "不属于Alzheimer 病的病理变化是",
+  "options": [
+   "老年斑",
+   "神经原纤维缠结",
+   "Hirano 小体",
+   "颗粒空泡变性",
+   "Lewy 小体"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q080",
+  "ch": 12,
+  "num": 80,
+  "stem": "属于Parkinson 病的病理变化是",
+  "options": [
+   "老年斑",
+   "神经原纤维缠结",
+   "Hirano 小体",
+   "颗粒空泡变性",
+   "Lewy 小体"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

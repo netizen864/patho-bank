@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c11-q041",
+  "ch": 11,
+  "num": 41,
+  "stem": "分泌降钙素的甲状腺癌是",
+  "options": [
+   "滤泡性癌",
+   "乳头状癌",
+   "髓样癌",
+   "未分化癌",
+   "鳞状细胞癌"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q042",
+  "ch": 11,
+  "num": 42,
+  "stem": "恶性度最高的甲状腺癌是",
+  "options": [
+   "滤泡性癌",
+   "乳头状癌",
+   "髓样癌",
+   "未分化癌",
+   "鳞状细胞癌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q043",
+  "ch": 11,
+  "num": 43,
+  "stem": "甲状腺乳头状腺癌的病理组织学特点是",
+  "options": [
+   "瘤细胞大小不一，可见奇异的巨核细胞",
+   "乳头分支多，被覆上皮细胞核呈毛玻璃样",
+   "滤泡结构，上皮具有不同程度的异型性，浸润被膜和血管",
+   "瘤细胞圆形或多边形，排列成团，分泌降钙素",
+   "瘤细胞呈梭形，异型性明显"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q044",
+  "ch": 11,
+  "num": 44,
+  "stem": "甲状腺滤泡腺癌的病理组织学特点是",
+  "options": [
+   "瘤细胞大小不一，可见奇异的巨核细胞",
+   "乳头分支多，被覆上皮细胞核呈毛玻璃样",
+   "滤泡结构，上皮具有不同程度的异型性，浸润被膜和血管",
+   "瘤细胞圆形或多边形，排列成团，分泌降钙素",
+   "瘤细胞呈梭形，异型性明显"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q045",
+  "ch": 11,
+  "num": 45,
+  "stem": "甲状腺髓样癌的病理组织学特点是",
+  "options": [
+   "瘤细胞大小不一，可见奇异的巨核细胞",
+   "乳头分支多，被覆上皮细胞核呈毛玻璃样",
+   "滤泡结构，上皮具有不同程度的异型性，浸润被膜和血管",
+   "瘤细胞圆形或多边形，排列成团，分泌降钙素",
+   "瘤细胞呈梭形，异型性明显"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q046",
+  "ch": 11,
+  "num": 46,
+  "stem": "甲状腺梭形细胞未分化癌的病理组织学特点是",
+  "options": [
+   "瘤细胞大小不一，可见奇异的巨核细胞",
+   "乳头分支多，被覆上皮细胞核呈毛玻璃样",
+   "滤泡结构，上皮具有不同程度的异型性，浸润被膜和血管",
+   "瘤细胞圆形或多边形，排列成团，分泌降钙素",
+   "瘤细胞呈梭形，异型性明显"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q047",
+  "ch": 11,
+  "num": 47,
+  "stem": "甲状腺巨细胞型未分化癌的病理组织学特点是",
+  "options": [
+   "瘤细胞大小不一，可见奇异的巨核细胞",
+   "乳头分支多，被覆上皮细胞核呈毛玻璃样",
+   "滤泡结构，上皮具有不同程度的异型性，浸润被膜和血管",
+   "瘤细胞圆形或多边形，排列成团，分泌降钙素",
+   "瘤细胞呈梭形，异型性明显"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q048",
+  "ch": 11,
+  "num": 48,
+  "stem": "不符合甲状腺癌的描述是",
+  "options": [
+   "乳头状癌恶性度高，易发生血道转移",
+   "滤泡腺癌恶性度较高，易发生血道转移",
+   "未分化癌恶性度高，易发生血道转移",
+   "髓样癌为C 细胞发生的恶性肿瘤",
+   "鳞癌罕见"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q049",
+  "ch": 11,
+  "num": 49,
+  "stem": "不符合胰岛素依赖型糖尿病的特点是",
+  "options": [
+   "患者多为青少年",
+   "胰岛无明显病理变化",
+   "血中胰岛素明显降低",
+   "易合并酮症甚至昏迷",
+   "治疗依赖胰岛素"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q050",
+  "ch": 11,
+  "num": 50,
+  "stem": "不符合非胰岛素依赖型糖尿病的特点是",
+  "options": [
+   "患者发病年龄多在40 岁以上",
+   "胰岛B 细胞明显减少，胰岛数目亦减少",
+   "血中胰岛素可以不下降",
+   "无自家免疫反应的表现",
+   "肥胖与本型发病有重要关系"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q051",
+  "ch": 11,
+  "num": 51,
+  "stem": "Ⅰ型糖尿病的病变特点是",
+  "options": [
+   "胰岛无炎症改变",
+   "胰岛进行性破坏，B 细胞减少",
+   "胰岛体积正常",
+   "胰岛数目正常",
+   "胰岛数量正常"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q052",
+  "ch": 11,
+  "num": 52,
+  "stem": "Ⅱ型糖尿病的病变特点是",
+  "options": [
+   "胰岛内淋巴细胞浸润",
+   "胰岛进行性破坏，B 细胞减少",
+   "胰岛细胞无明显减少",
+   "胰岛纤维化",
+   "胰岛变小"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q053",
+  "ch": 11,
+  "num": 53,
+  "stem": "不符合Ⅰ型糖尿病的病因的描述是",
+  "options": [
+   "与病毒感染有关",
+   "与自身免疫有关",
+   "与遗传因素有关",
+   "与肥胖有关",
+   "以上都是"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q054",
+  "ch": 11,
+  "num": 54,
+  "stem": "不符合Ⅱ型糖尿病的病因的描述是",
+  "options": [
+   "与胰岛素作用不足有关",
+   "与自身免疫有关",
+   "与遗传因素有关",
+   "与肥胖有关",
+   "与胰岛素抵抗性有关"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q055",
+  "ch": 11,
+  "num": 55,
+  "stem": "符合Ⅱ型糖尿病的病因的描述是",
+  "options": [
+   "与感染有关",
+   "与自身免疫有关",
+   "与遗传因素有关",
+   "与胰岛素分泌减少有关",
+   "以上都不是"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q056",
+  "ch": 11,
+  "num": 56,
+  "stem": "符合Ⅰ型糖尿病的病因的描述是",
+  "options": [
+   "与胰岛素作用不足有关",
+   "与自身免疫有关",
+   "与胰岛素抵抗性有关",
+   "与肥胖有关",
+   "以上都不是"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q057",
+  "ch": 11,
+  "num": 57,
+  "stem": "糖尿病引起的动脉病变是",
+  "options": [
+   "结节性动脉炎",
+   "动脉粥样硬化及细动脉玻璃样变",
+   "动脉中层钙化",
+   "高安动脉炎",
+   "血栓闭塞性脉管炎"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q058",
+  "ch": 11,
+  "num": 58,
+  "stem": "不符合糖尿病引起的肾脏病变是",
+  "options": [
+   "弥漫性肾小球硬化",
+   "结节性肾小球硬化",
+   "细动脉硬化",
+   "脂性肾病",
+   "肾盂肾炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q059",
+  "ch": 11,
+  "num": 59,
+  "stem": "糖尿病引起患者失明的主要原因是",
+  "options": [
+   "视网膜水肿",
+   "视网膜出血",
+   "视网膜纤维组织增生",
+   "毛细血管基底膜增厚",
+   "视网膜剥离"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q060",
+  "ch": 11,
+  "num": 60,
+  "stem": "不符合糖尿病引起的神经系统病变的描述是",
+  "options": [
+   "主要累及外周神经",
+   "可引起肢体疼痛",
+   "可引起肌肉麻痹",
+   "可引起胃肠功能障碍",
+   "脑细胞不受累"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q061",
+  "ch": 11,
+  "num": 61,
+  "stem": "糖尿病引起的动脉病变特点是",
+  "options": [
+   "引起动脉壁纤维素样坏死",
+   "动脉粥样硬化发病年龄早，进展快",
+   "引起动脉中层钙化",
+   "累及大、中动脉",
+   "引起心、脑血管病"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q062",
+  "ch": 11,
+  "num": 62,
+  "stem": "糖尿病引起的最常见的肾脏病变是",
+  "options": [
+   "肾小球硬化",
+   "急性肾盂肾炎",
+   "细动脉硬化",
+   "脂性肾病",
+   "慢性肾盂肾炎"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q063",
+  "ch": 11,
+  "num": 63,
+  "stem": "糖尿病引起的具有特异性的血管病变是",
+  "options": [
+   "血管壁纤维素样坏死",
+   "粥瘤形成",
+   "毛细血管基底膜增厚",
+   "细动脉玻璃样变",
+   "静脉血栓形成"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q064",
+  "ch": 11,
+  "num": 64,
+  "stem": "不符合糖尿病的描述是",
+  "options": [
+   "高血糖为主要指标",
+   "多食、多饮、多尿、体重减少为主要症状",
+   "易发生酮症酸中毒",
+   "易发生心、脑血管病",
+   "抗感染能力正常"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q065",
+  "ch": 11,
+  "num": 65,
+  "stem": "APUD 细胞来源于",
+  "options": [
+   "外胚层",
+   "内胚层",
+   "间叶组织",
+   "神经嵴",
+   "以上都不是"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q066",
+  "ch": 11,
+  "num": 66,
+  "stem": "不符合APUD 细胞的描述是",
+  "options": [
+   "具有摄取氨前提脱羧的功能",
+   "分泌多肽激素",
+   "胞浆内有神经内分泌颗粒",
+   "存在于内分泌腺体内",
+   "不存在于皮肤粘膜"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q067",
+  "ch": 11,
+  "num": 67,
+  "stem": "不属于APUD 瘤的是",
+  "options": [
+   "肺小细胞癌",
+   "胃肠道类癌",
+   "胃泌素瘤",
+   "胰岛细胞瘤",
+   "神经纤维瘤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q068",
+  "ch": 11,
+  "num": 68,
+  "stem": "属于APUD 瘤的是",
+  "options": [
+   "肺鳞癌",
+   "肺腺癌",
+   "支气管类癌",
+   "肺大细胞癌",
+   "细支气管肺泡细胞癌"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q069",
+  "ch": 11,
+  "num": 69,
+  "stem": "不符合异位激素肿瘤的描述是",
+  "options": [
+   "肺癌可产生异位激素",
+   "胰腺癌可产生异位激素",
+   "肝癌可产生异位激素",
+   "肾癌不产生异位激素",
+   "肉瘤可产生异位激素"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q070",
+  "ch": 11,
+  "num": 70,
+  "stem": "异位激素肿瘤一般不产生",
+  "options": [
+   "ACTH",
+   "甲状旁腺素",
+   "甲状腺素",
+   "降钙素",
+   "绒毛膜促性腺激素"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q071",
+  "ch": 11,
+  "num": 71,
+  "stem": "不符合多发性内分泌肿瘤的描述是",
+  "options": [
+   "累及两个以上的内分泌腺体",
+   "多有内分泌障碍",
+   "无家族遗传性",
+   "可分为MENⅠ、Ⅱ、Ⅲ型",
+   "可发生肿瘤和增生病变"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q072",
+  "ch": 11,
+  "num": 72,
+  "stem": "不属于APUD 瘤的是",
+  "options": [
+   "甲状腺未分化癌",
+   "嗜铬细胞瘤",
+   "胃泌素瘤",
+   "胰岛细胞瘤",
+   "甲状旁腺腺瘤"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q073",
+  "ch": 11,
+  "num": 73,
+  "stem": "hypothyroidism",
+  "options": [
+   "甲状腺功能亢进",
+   "甲状腺功能低下",
+   "甲状腺肿",
+   "甲状腺毒症",
+   "糖尿病"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q074",
+  "ch": 11,
+  "num": 74,
+  "stem": "diadetes mellitus",
+  "options": [
+   "甲状腺功能亢进",
+   "甲状腺功能低下",
+   "甲状腺肿",
+   "桥本病",
+   "糖尿病"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q075",
+  "ch": 11,
+  "num": 75,
+  "stem": "exophthalmic goiter",
+  "options": [
+   "甲状腺功能亢进",
+   "甲状腺功能低下",
+   "突眼性甲状腺肿",
+   "单纯性甲状腺肿",
+   "糖尿病"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q076",
+  "ch": 11,
+  "num": 76,
+  "stem": "follicular carcinoma",
+  "options": [
+   "梭形细胞癌",
+   "髓样癌",
+   "未分化癌",
+   "滤泡癌",
+   "乳头状癌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q079",
+  "ch": 11,
+  "num": 79,
+  "stem": "pheochromocytoma",
+  "options": [
+   "梭形细胞癌",
+   "髓样癌",
+   "未分化癌",
+   "滤泡癌",
+   "乳头状癌"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q080",
+  "ch": 11,
+  "num": 80,
+  "stem": "multiple endocrine neoplasia syndrome",
+  "options": [
+   "巨人症",
+   "呆小症",
+   "多发性内分泌肿瘤综合征",
+   "急性呼吸窘迫综合征",
+   "继发性免役缺陷综合征"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q081",
+  "ch": 11,
+  "num": 81,
+  "stem": "pituitary adenoma",
+  "options": [
+   "垂体腺癌",
+   "垂体腺瘤",
+   "甲状腺癌",
+   "甲状腺腺瘤",
+   "胰岛细胞瘤"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c11-q082",
+  "ch": 11,
+  "num": 82,
+  "stem": "hypopituitarism",
+  "options": [
+   "甲状腺功能亢进",
+   "甲状腺功能低下",
+   "垂体功能亢进",
+   "垂体功能低下",
+   "尿崩症"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

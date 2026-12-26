@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c08-q121",
+  "ch": 8,
+  "num": 121,
+  "stem": "尿结石不会引起",
+  "options": [
+   "肾盂肾炎",
+   "输尿管粘膜溃疡",
+   "血尿",
+   "粘膜慢性炎",
+   "肾细胞癌"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q122",
+  "ch": 8,
+  "num": 122,
+  "stem": "最常见的尿结石类型是",
+  "options": [
+   "草酸盐结石",
+   "磷酸钙结石",
+   "磷酸铵酶结石",
+   "尿酸盐结石",
+   "胱氨酸结石"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q123",
+  "ch": 8,
+  "num": 123,
+  "stem": "尿结石中主要的成分是",
+  "options": [
+   "无机盐结晶",
+   "粘蛋白",
+   "胆固醇",
+   "胆色素",
+   "虫卵"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q124",
+  "ch": 8,
+  "num": 124,
+  "stem": "尿结石对机体的主要影响是",
+  "options": [
+   "癌变",
+   "纤维化",
+   "血尿",
+   "慢性炎",
+   "阻塞和损伤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q125",
+  "ch": 8,
+  "num": 125,
+  "stem": "不符合尿结石形成的原因是",
+  "options": [
+   "尿内盐类浓度增高",
+   "蛋白尿",
+   "尿潴留",
+   "尿内异物",
+   "尿液pH 的改变"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q126",
+  "ch": 8,
+  "num": 126,
+  "stem": "引起尿结石的最常见的因素是",
+  "options": [
+   "高尿酸尿",
+   "高钙尿",
+   "高草酸尿",
+   "高胱氨酸尿",
+   "高嘌呤尿"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q127",
+  "ch": 8,
+  "num": 127,
+  "stem": "最常见的引起高尿钙的原因是",
+  "options": [
+   "长期卧床引起骨钙吸收过多",
+   "肾近曲管钙重吸收减少",
+   "甲状旁腺功能亢进",
+   "经消化道钙吸收过多",
+   "恶性肿瘤骨转移"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q128",
+  "ch": 8,
+  "num": 128,
+  "stem": "尿结石最常见的部位是",
+  "options": [
+   "肾实质",
+   "肾盏",
+   "肾盂",
+   "输尿管",
+   "膀胱"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q129",
+  "ch": 8,
+  "num": 129,
+  "stem": "不符合继发性肾小球肾炎的描述是",
+  "options": [
+   "肾小球病变是全身疾病的一部分",
+   "其他脏器疾病累及肾小球",
+   "临床表现与原发性肾小球肾炎不同",
+   "肾小球病变与原发性肾小球肾炎不易区分",
+   "预后取决于原发性疾病和肾脏疾病"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q130",
+  "ch": 8,
+  "num": 130,
+  "stem": "不引起继发性肾小球肾炎的疾病有",
+  "options": [
+   "糖尿病",
+   "Wegener 肉芽肿",
+   "系膜性红斑狼疮",
+   "结核病",
+   "乙型肝炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q131",
+  "ch": 8,
+  "num": 131,
+  "stem": "预后较好的狼疮性肾小球肾炎是",
+  "options": [
+   "轻微病变性肾小球肾炎",
+   "膜性肾小球肾炎",
+   "膜增生性肾小球肾炎",
+   "新月体性肾小球肾炎",
+   "系膜增生性肾小球肾炎"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q132",
+  "ch": 8,
+  "num": 132,
+  "stem": "亚急性细菌性心内膜炎常引起",
+  "options": [
+   "轻微病变性肾小球肾炎",
+   "膜性肾小球肾炎",
+   "膜增生性肾小球肾炎",
+   "局灶性肾小球肾炎",
+   "系膜增生性肾小球肾炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q133",
+  "ch": 8,
+  "num": 133,
+  "stem": "过敏性紫癜性肾小球肾炎最常见的是",
+  "options": [
+   "轻微病变性肾小球肾炎",
+   "膜性肾小球肾炎",
+   "膜增生性肾小球肾炎",
+   "新月体性肾小球肾炎",
+   "系膜增生性肾小球肾炎"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q134",
+  "ch": 8,
+  "num": 134,
+  "stem": "Goodpasture 综合征是",
+  "options": [
+   "循环免疫复合物性肾小球肾炎",
+   "植入性非肾性抗原引起的肾小球肾炎",
+   "抗基底膜抗体引起的肺出血肾炎综合征",
+   "IgA 肾病",
+   "致密物沉积病"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q135",
+  "ch": 8,
+  "num": 135,
+  "stem": "Wegener 肉芽肿主要引起",
+  "options": [
+   "轻微病变性肾小球肾炎",
+   "膜性肾小球肾炎",
+   "膜增生性肾小球肾炎",
+   "局灶性节段性坏死性肾小球肾炎",
+   "系膜增生性肾小球肾炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q136",
+  "ch": 8,
+  "num": 136,
+  "stem": "糖尿病主要引起",
+  "options": [
+   "肾小球硬化",
+   "膜性肾小球肾炎",
+   "膜增生性肾小球肾炎",
+   "新月体性肾小球肾炎",
+   "系膜增生性肾小球肾炎"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q137",
+  "ch": 8,
+  "num": 137,
+  "stem": "最常见的肾囊肿性疾病是",
+  "options": [
+   "婴儿型多囊肾",
+   "成人型多囊肾",
+   "囊性肾结构不良",
+   "单纯性肾囊肿",
+   "髓质海绵肾"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q138",
+  "ch": 8,
+  "num": 138,
+  "stem": "常染色体显性遗传引起的肾囊肿性疾病是",
+  "options": [
+   "婴儿型多囊肾",
+   "成人型多囊肾",
+   "囊性肾结构不良",
+   "单纯性肾囊肿",
+   "髓质海绵肾"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q139",
+  "ch": 8,
+  "num": 139,
+  "stem": "常染色体隐性遗传引起的肾囊肿性疾病是",
+  "options": [
+   "婴儿型多囊肾",
+   "成人型多囊肾",
+   "囊性肾结构不良",
+   "单纯性肾囊肿",
+   "髓质海绵肾"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q140",
+  "ch": 8,
+  "num": 140,
+  "stem": "不符合成人型多囊肾的描述是",
+  "options": [
+   "常在50 岁左右出现肾功能衰竭",
+   "多累及单侧肾脏",
+   "肾脏体积增大",
+   "肾脏由大小不等的囊肿构成",
+   "囊肿来自肾小管和集合管"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q141",
+  "ch": 8,
+  "num": 141,
+  "stem": "不符合急性肾功能衰竭的描述是",
+  "options": [
+   "急性少尿或无尿",
+   "氮质血症",
+   "水电解质和酸碱平衡紊乱",
+   "肾小管急性损伤是发病的中心环节",
+   "蛋白尿、血尿、水肿和少尿"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q142",
+  "ch": 8,
+  "num": 142,
+  "stem": "不属于急性肾小管坏死的是",
+  "options": [
+   "挤压综合征",
+   "肝肾综合征",
+   "Goodpasture 综合征",
+   "休克肾",
+   "中毒性肾病"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q143",
+  "ch": 8,
+  "num": 143,
+  "stem": "急性肾功能衰竭的主要病变是",
+  "options": [
+   "蛋白管型",
+   "肾小球损伤",
+   "集合管扩张",
+   "肾小管坏死",
+   "肾细动脉纤维素样坏死"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q144",
+  "ch": 8,
+  "num": 144,
+  "stem": "引起急性肾小管坏死的主要因素是",
+  "options": [
+   "缺血和中毒",
+   "水电解质和酸碱平衡紊乱",
+   "免疫复合物沉积",
+   "变态反应",
+   "细菌感染"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q145",
+  "ch": 8,
+  "num": 145,
+  "stem": "不引起肾病综合征的肾小球肾炎的是",
+  "options": [
+   "轻微病变性肾小球肾炎",
+   "膜性肾小球肾炎",
+   "膜增生性肾小球肾炎",
+   "新月体性肾小球肾炎",
+   "系膜增生性肾小球肾炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q146",
+  "ch": 8,
+  "num": 146,
+  "stem": "男性，34 岁，肾病综合征十多年。近年来出现高血压、多尿、夜尿。近来出现贫血、视力减退、心率紊乱、全身出现尿味、身体虚弱等症状。数月来，呕吐、抽搐、昏迷而死亡。肾脏的病理表现可能为",
+  "options": [
+   "蚤咬肾",
+   "大白肾",
+   "大红肾",
+   "颗粒性萎缩肾",
+   "肾梗死"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q147",
+  "ch": 8,
+  "num": 147,
+  "stem": "女性，45 岁，数年前曾出现发烧、尿频、尿急、尿疼等尿路刺激症，未彻底治疗。近年来上述症状时轻时重。符合该患者疾病的病理变化是",
+  "options": [
+   "肾入球小动脉玻璃样变",
+   "肾小球新月体形成",
+   "肾小管坏死",
+   "尿内可见大量脓细胞，可查到大肠杆菌",
+   "肾小球广泛硬化"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q148",
+  "ch": 8,
+  "num": 148,
+  "stem": "男性，10 岁，2 周前患扁桃腺炎，经治疗好转。近2 天来出现眼睑水肿，少尿、血尿，尿蛋白（+++），血压升高（150/90mmHg）。患者的临床表现符合",
+  "options": [
+   "急性肾炎综合征",
+   "慢性肾炎综合征",
+   "急进性肾炎综合征",
+   "隐匿性肾炎综合征",
+   "肾病综合征"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q149",
+  "ch": 8,
+  "num": 149,
+  "stem": "肾病综合征不包括",
+  "options": [
+   "蛋白尿",
+   "血尿",
+   "严重水肿",
+   "高脂血症",
+   "低蛋白血症"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q150",
+  "ch": 8,
+  "num": 150,
+  "stem": "急进性肾炎综合征是指",
+  "options": [
+   "蛋白尿、脓尿、菌尿",
+   "血尿、蛋白尿、少尿，快速进入肾功能衰竭",
+   "无症状的蛋白尿、血尿",
+   "大量蛋白尿、低蛋白血症、高度水肿和高胆固醇血症",
+   "突起性血尿，伴有水肿、蛋白尿、少尿"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q151",
+  "ch": 8,
+  "num": 151,
+  "stem": "隐匿性肾炎综合征可见于",
+  "options": [
+   "慢性硬化性肾小球肾炎",
+   "轻微病变性肾小球肾炎",
+   "新月体性肾小球肾炎",
+   "局灶性节段性肾小球肾炎",
+   "膜性肾小球肾炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q152",
+  "ch": 8,
+  "num": 152,
+  "stem": "小儿肾病综合征主要见于",
+  "options": [
+   "慢性硬化性肾小球肾炎",
+   "轻微病变性肾小球肾炎",
+   "新月体性肾小球肾炎",
+   "局灶性节段性肾小球肾炎",
+   "膜性肾小球肾炎"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q153",
+  "ch": 8,
+  "num": 153,
+  "stem": "glomerulonephritis",
+  "options": [
+   "肾盂肾炎",
+   "肾母细胞瘤",
+   "肾小球肾炎",
+   "肾病",
+   "尿石症"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q154",
+  "ch": 8,
+  "num": 154,
+  "stem": "nephroblastoma",
+  "options": [
+   "肾盂肾炎",
+   "肾母细胞瘤",
+   "肾小球肾炎",
+   "肾病",
+   "尿石症"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q155",
+  "ch": 8,
+  "num": 155,
+  "stem": "pyelonephritis",
+  "options": [
+   "肾盂肾炎",
+   "肾母细胞瘤",
+   "肾小球肾炎",
+   "肾病",
+   "尿石症"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q156",
+  "ch": 8,
+  "num": 156,
+  "stem": "urolithiasis",
+  "options": [
+   "肾盂肾炎",
+   "肾母细胞瘤",
+   "肾小球肾炎",
+   "肾病",
+   "尿石症"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q157",
+  "ch": 8,
+  "num": 157,
+  "stem": "transitional cell carcinoma",
+  "options": [
+   "移行细胞癌",
+   "鳞状细胞癌",
+   "肾细胞癌",
+   "肾母细胞瘤",
+   "移行细胞乳头状瘤"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q158",
+  "ch": 8,
+  "num": 158,
+  "stem": "uremia",
+  "options": [
+   "肾盂肾炎",
+   "肾母细胞瘤",
+   "肾小球肾炎",
+   "尿毒症",
+   "尿石症"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q159",
+  "ch": 8,
+  "num": 159,
+  "stem": "crescentic glomerulonephritis",
+  "options": [
+   "膜性肾小球肾炎",
+   "轻微病变性肾小球肾炎",
+   "新月体性肾小球肾炎",
+   "系膜增生性肾小球肾炎",
+   "膜性增生性肾小球肾炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c08-q160",
+  "ch": 8,
+  "num": 160,
+  "stem": "mesangioproliferative glomerulonephritis",
+  "options": [
+   "膜性肾小球肾炎",
+   "轻微病变性肾小球肾炎",
+   "新月体性肾小球肾炎",
+   "系膜增生性肾小球肾炎",
+   "膜性增生性肾小球肾炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

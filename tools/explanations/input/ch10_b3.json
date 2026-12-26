@@ -1,0 +1,172 @@
+[
+ {
+  "id": "c10-q081",
+  "ch": 10,
+  "num": 81,
+  "stem": "急性白血病最常见的死亡原因是",
+  "options": [
+   "感染",
+   "出血、特别是颅内出血",
+   "贫血",
+   "免疫功能低下",
+   "疼痛"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q082",
+  "ch": 10,
+  "num": 82,
+  "stem": "关于恶性组织细胞增生症，下列哪一项是错误的？",
+  "options": [
+   "主要侵犯淋巴结、肝、脾、骨髓",
+   "一般至少有两个以上不同器官和组织同时受累",
+   "脾内瘤细胞主要浸润于白髓",
+   "淋巴结内瘤细胞浸润于淋巴窦",
+   "肿瘤细胞有吞噬红细胞现象"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q083",
+  "ch": 10,
+  "num": 83,
+  "stem": "组织细胞增生症X 时增生的细胞是",
+  "options": [
+   "淋巴细胞",
+   "单核细胞",
+   "Langerhans 细胞",
+   "巨噬细胞",
+   "浆细胞"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q084",
+  "ch": 10,
+  "num": 84,
+  "stem": "不符合LetteretSiwe 病的描述是",
+  "options": [
+   "多见于3 岁以下儿童",
+   "发病急、进展快",
+   "肝、脾、淋巴结肿大",
+   "增生的Langerhans 细胞分化差、异型性显著",
+   "骨组织内形成局限性病灶"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q085",
+  "ch": 10,
+  "num": 85,
+  "stem": "不符合HandSchüllerChristian 病的描述是",
+  "options": [
+   "多见于幼儿",
+   "病变广泛",
+   "骨组织病变突出",
+   "多累及颅骨和颌骨",
+   "增生的Langerhans 细胞分化差、异型性显著"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q086",
+  "ch": 10,
+  "num": 86,
+  "stem": "不符合嗜酸性肉芽肿的描述是",
+  "options": [
+   "多见于青少年",
+   "病变局限于骨",
+   "病灶多发",
+   "一般不累及内脏",
+   "病变内大量Langerhans 细胞增生，伴嗜酸粒细胞浸润"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q087",
+  "ch": 10,
+  "num": 87,
+  "stem": "多发性骨髓瘤是",
+  "options": [
+   "淋巴细胞的恶性肿瘤",
+   "单核细胞的恶性肿瘤",
+   "Langerhans 细胞的恶性肿瘤",
+   "粒细胞的恶性肿瘤",
+   "浆细胞的恶性肿瘤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q088",
+  "ch": 10,
+  "num": 88,
+  "stem": "不符合多发性骨髓瘤的描述是",
+  "options": [
+   "多发性溶骨性破坏",
+   "浆细胞的多克隆增生",
+   "肿瘤细胞产生M 蛋白",
+   "患者血液中M 蛋白增高",
+   "多数患者尿中BenceJones 蛋白阳性"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q089",
+  "ch": 10,
+  "num": 89,
+  "stem": "不符合多发性骨髓瘤的描述是",
+  "options": [
+   "多发性溶骨性破坏",
+   "浆细胞呈单克隆增生",
+   "肿瘤细胞产生M 蛋白",
+   "患者血液中M 蛋白增高",
+   "患者尿中BenceJones 蛋白为重链"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c10-q090",
+  "ch": 10,
+  "num": 90,
+  "stem": "不符合多发性骨髓瘤的描述是",
+  "options": [
+   "多发性溶骨性破坏",
+   "病变内大量成熟的浆细胞增生",
+   "半数患者引起骨髓瘤肾病",
+   "可引起贫血、白细胞减少和出血倾向",
+   "感染和肾功能衰竭是主要死亡原因"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

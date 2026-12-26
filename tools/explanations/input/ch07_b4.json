@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c07-q121",
+  "ch": 7,
+  "num": 121,
+  "stem": "不符合急性出血性坏死性肠炎的描述是",
+  "options": [
+   "病变呈节段性分布",
+   "主要累及大肠",
+   "小儿多见",
+   "引起肠穿孔",
+   "肠壁出血坏死"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q122",
+  "ch": 7,
+  "num": 122,
+  "stem": "符合急性出血性坏死性肠炎的描述是",
+  "options": [
+   "主要累及小肠",
+   "病变只累及粘膜层",
+   "病变界限不清楚",
+   "成人多见",
+   "由大肠杆菌引起"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q123",
+  "ch": 7,
+  "num": 123,
+  "stem": "不符合Crohn 病的描述是",
+  "options": [
+   "只累及回肠",
+   "呈节段性分布",
+   "常呈慢性经过",
+   "肠粘膜呈鹅卵石状外观",
+   "形成裂隙及匐行性溃疡"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q124",
+  "ch": 7,
+  "num": 124,
+  "stem": "符合溃疡性结肠炎的描述是",
+  "options": [
+   "肉芽肿形成",
+   "病变多局限于粘膜和粘膜下层",
+   "形成大量腺瘤性息肉",
+   "由金黄色葡萄球菌感染引起",
+   "溃疡圆形或椭圆形，其长轴与肠管相平行"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q125",
+  "ch": 7,
+  "num": 125,
+  "stem": "不符合溃疡性结肠炎的描述是",
+  "options": [
+   "肉芽肿形成",
+   "病变多局限于粘膜和粘膜下层",
+   "粘膜多量慢性炎细胞浸润",
+   "多量假息肉形成",
+   "隐窝脓肿形成"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q126",
+  "ch": 7,
+  "num": 126,
+  "stem": "符合Crohn 病的描述是",
+  "options": [
+   "肠壁粘膜高度水肿呈鹅卵石状，有匐行溃疡",
+   "肠粘膜出现大片坏死并形成大的溃疡",
+   "溃疡呈环状与肠轴垂直，边缘不整齐",
+   "溃疡边缘整齐，长轴与肠轴平行",
+   "溃疡与正常粘膜相间存在"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q127",
+  "ch": 7,
+  "num": 127,
+  "stem": "与原发性吸收不良综合征密切相关的因素是",
+  "options": [
+   "脂肪",
+   "动物蛋白",
+   "麦胶蛋白",
+   "植物纤维",
+   "牛奶"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q128",
+  "ch": 7,
+  "num": 128,
+  "stem": "不符合菌群失调性假膜性肠炎的描述是",
+  "options": [
+   "与梭形芽孢杆菌有关",
+   "与长期使用广谱抗生素有关",
+   "与肠道正常菌群失调有关",
+   "形成假膜性肠炎",
+   "主要累及小肠"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q129",
+  "ch": 7,
+  "num": 129,
+  "stem": "不符合细菌性肝脓肿的描述是",
+  "options": [
+   "可为单发或多发",
+   "经胆道上行感染常呈多发性",
+   "经血行感染常呈单发性",
+   "可引起脓胸",
+   "可引起膈肌下脓肿"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q130",
+  "ch": 7,
+  "num": 130,
+  "stem": "不符合细菌性肝脓肿的描述是",
+  "options": [
+   "多经邻近器官感染直接蔓延而来",
+   "死亡率高",
+   "多发生于免疫功能低下的患者",
+   "可经胆道上行感染",
+   "可经血行感染"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q131",
+  "ch": 7,
+  "num": 131,
+  "stem": "不符合自身免疫性肝炎的描述是",
+  "options": [
+   "可发生于类风湿性关节炎患者",
+   "可发生于红斑狼疮患者",
+   "可发生于溃疡性结肠炎患者",
+   "可发生于干燥综合征患者",
+   "肝脏基本病变与病毒性肝炎不同"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q132",
+  "ch": 7,
+  "num": 132,
+  "stem": "支持自身免疫性肝炎的描述是",
+  "options": [
+   "中年男性患者多见",
+   "HBsAg 阳性",
+   "自身抗体阳性",
+   "肝细胞弥漫水肿",
+   "肝细胞灶状坏死"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q133",
+  "ch": 7,
+  "num": 133,
+  "stem": "不符合药物性肝病的描述是",
+  "options": [
+   "可引起肝细胞坏死",
+   "可引起淤胆",
+   "可引起肝功能异常",
+   "可引起肝细胞脂肪变性",
+   "不引起肝肿瘤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q134",
+  "ch": 7,
+  "num": 134,
+  "stem": "区分药物性肝病与病毒性肝炎的重要指标是",
+  "options": [
+   "肝细胞坏死",
+   "淤胆",
+   "肝功能异常",
+   "肝细胞脂肪变性",
+   "血清学病毒标志阳性"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q135",
+  "ch": 7,
+  "num": 135,
+  "stem": "不符合酒精性肝病的描述是",
+  "options": [
+   "肝细胞脂肪变性",
+   "肝细胞气球样变",
+   "肝细胞灶状坏死",
+   "中性粒细胞浸润",
+   "肝细胞透明小体形成"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q136",
+  "ch": 7,
+  "num": 136,
+  "stem": "酒精性肝病的最常见病变是",
+  "options": [
+   "肝细胞脂肪变性",
+   "肝细胞气球样变",
+   "肝细胞大片坏死",
+   "大量淋巴细胞浸润",
+   "肝细胞亚大片坏死"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q137",
+  "ch": 7,
+  "num": 137,
+  "stem": "不符合胆石症的病因发病的描述是",
+  "options": [
+   "胆汁理化性状的改变",
+   "胆汁淤滞",
+   "细菌感染",
+   "常为单一因素引起",
+   "胆色素和胆固醇析出"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q138",
+  "ch": 7,
+  "num": 138,
+  "stem": "胆道泥沙样结石是",
+  "options": [
+   "色素性结石",
+   "胆固醇性结石",
+   "混合性结石",
+   "胆囊结石",
+   "胆管结石"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q139",
+  "ch": 7,
+  "num": 139,
+  "stem": "符合我国胆石症的描述是",
+  "options": [
+   "胆固醇性结石多见",
+   "混合性结石和色素性结石多见",
+   "胆囊结石少见",
+   "肝内胆管结石多见",
+   "胆道蛔虫引起的结石多见"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q140",
+  "ch": 7,
+  "num": 140,
+  "stem": "符合胆道炎症病因的描述是",
+  "options": [
+   "多由大肠杆菌感染引起",
+   "多由葡萄球菌感染引起",
+   "多由链球菌感染引起",
+   "多由胆道蛔虫引起",
+   "多经血道、淋巴道感染"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q141",
+  "ch": 7,
+  "num": 141,
+  "stem": "符合急性胆管炎的描述是",
+  "options": [
+   "胆管以淋巴细胞浸润为主",
+   "胆管壁纤维化",
+   "胆管上皮变性坏死",
+   "胆管上皮异型增生",
+   "胆管周围纤维组织增生"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q142",
+  "ch": 7,
+  "num": 142,
+  "stem": "符合慢性胆囊炎的描述是",
+  "options": [
+   "常合并胆囊结石",
+   "胆囊壁坏疽",
+   "胆囊壁以中性粒细胞浸润为主",
+   "胆囊粘膜溃疡形成",
+   "浆膜纤维素渗出"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q143",
+  "ch": 7,
+  "num": 143,
+  "stem": "不符合肝外胆管癌的描述是",
+  "options": [
+   "可引起黄疸和胆道感染",
+   "与胆道结石有关",
+   "与先天性胆管扩张有关",
+   "以鳞癌多见",
+   "以胆囊管癌多见"
+  ],
+  "answer": "D",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q144",
+  "ch": 7,
+  "num": 144,
+  "stem": "胆囊癌最常见的组织学类型是",
+  "options": [
+   "鳞癌",
+   "腺鳞癌",
+   "高分化腺癌",
+   "类癌",
+   "未分化癌"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q145",
+  "ch": 7,
+  "num": 145,
+  "stem": "不符合急性胰腺炎的描述是",
+  "options": [
+   "引起休克",
+   "合并急性腹膜炎",
+   "血清及尿中淀粉酶含量升高",
+   "血清钙及钾离子浓度降低",
+   "血清碱性磷酸酶活力增高"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q146",
+  "ch": 7,
+  "num": 146,
+  "stem": "不符合急性水肿性胰腺炎的描述是",
+  "options": [
+   "多局限于胰尾",
+   "胰腺弥漫受累",
+   "可见局灶性脂肪坏死",
+   "多数预后较好",
+   "少数发展为出血性胰腺炎"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q147",
+  "ch": 7,
+  "num": 147,
+  "stem": "不符合慢性胰腺炎病理特点的描述是",
+  "options": [
+   "胰腺质地变硬",
+   "腺泡萎缩",
+   "间质纤维组织增生",
+   "可见广泛性坏死",
+   "可形成假囊肿"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q148",
+  "ch": 7,
+  "num": 148,
+  "stem": "符合慢性胰腺炎的病变是",
+  "options": [
+   "间质充血水肿",
+   "腺泡及胰岛组织萎缩消失，伴有纤维化",
+   "胰腺组织结构模糊不清",
+   "胰腺周围脂肪钙皂形成",
+   "间质中性粒细胞浸润"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q149",
+  "ch": 7,
+  "num": 149,
+  "stem": "急性出血性胰腺炎的病变特点是",
+  "options": [
+   "间质充血水肿",
+   "腺泡及胰岛组织萎缩消失，伴有纤维化",
+   "胰腺组织大片坏死",
+   "胰腺周围脂肪钙皂形成",
+   "间质单核细胞浸润"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q150",
+  "ch": 7,
+  "num": 150,
+  "stem": "符合急性胰腺炎病因发病的描述是",
+  "options": [
+   "由细菌感染引起",
+   "由缺血引起",
+   "与胃酸分泌过高有关",
+   "由胰蛋白酶自身消化引起",
+   "由胆汁腐蚀引起"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q151",
+  "ch": 7,
+  "num": 151,
+  "stem": "胰腺癌最常见的好发部位是",
+  "options": [
+   "胰尾",
+   "胰体",
+   "胰头",
+   "胰管",
+   "以上都不是"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q152",
+  "ch": 7,
+  "num": 152,
+  "stem": "不符合胰腺癌的描述是",
+  "options": [
+   "腺管状腺癌多见",
+   "CA199 是较好的肿瘤标记物",
+   "胰头癌、壶腹癌和胆总管下端癌治疗方案相同",
+   "胰腺癌大多数预后良好",
+   "起病隐匿"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q153",
+  "ch": 7,
+  "num": 153,
+  "stem": "gastritis",
+  "options": [
+   "胃癌",
+   "胃溃疡",
+   "胃炎",
+   "胃出血",
+   "阑尾炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q154",
+  "ch": 7,
+  "num": 154,
+  "stem": "peptic ulcer",
+  "options": [
+   "胃溃疡",
+   "十二指肠溃疡",
+   "溃疡穿孔",
+   "幽门梗阻",
+   "消化溃疡"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q155",
+  "ch": 7,
+  "num": 155,
+  "stem": "appendictis",
+  "options": [
+   "肠炎",
+   "胃炎",
+   "阑尾炎",
+   "肝炎",
+   "食管炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q156",
+  "ch": 7,
+  "num": 156,
+  "stem": "fulminant hepatitis",
+  "options": [
+   "急性肝炎",
+   "活动性肝炎",
+   "持续性肝炎",
+   "重型肝炎",
+   "普通型肝炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q157",
+  "ch": 7,
+  "num": 157,
+  "stem": "portal cirrhosis",
+  "options": [
+   "肝硬化",
+   "门脉性肝硬化",
+   "坏死后性肝硬化",
+   "胆管炎",
+   "肝纤维化"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q158",
+  "ch": 7,
+  "num": 158,
+  "stem": "cholelithiasis",
+  "options": [
+   "胆管炎",
+   "胆囊炎",
+   "胆管纤维化",
+   "胆石症",
+   "胆囊结石"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q159",
+  "ch": 7,
+  "num": 159,
+  "stem": "pancreatitis",
+  "options": [
+   "胰腺炎",
+   "胰腺癌",
+   "胆管炎",
+   "胆管癌",
+   "胆囊炎"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c07-q160",
+  "ch": 7,
+  "num": 160,
+  "stem": "hepatocellular carcinoma",
+  "options": [
+   "胰腺癌",
+   "胆囊癌",
+   "胆管上皮癌",
+   "肝细胞癌",
+   "混合性肝癌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

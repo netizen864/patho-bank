@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c06-q121",
+  "ch": 6,
+  "num": 121,
+  "stem": "肺癌的肉眼形态不包括",
+  "options": [
+   "肺门部巨大肿块",
+   "肺膜下的球形结节",
+   "散布于两肺的多发性结节",
+   "大叶性实性病变",
+   "小叶融合性实性病变"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q122",
+  "ch": 6,
+  "num": 122,
+  "stem": "肺癌的主要组织来源是",
+  "options": [
+   "支气管上皮细胞",
+   "Clara 细胞",
+   "Kultschitzky 细胞",
+   "Ⅰ型肺泡上皮细胞",
+   "Ⅱ性肺泡上皮细胞"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q123",
+  "ch": 6,
+  "num": 123,
+  "stem": "最容易引起的皮肤潮红、水泻、心动过速、支气管哮喘等症状的肺癌类型是",
+  "options": [
+   "低分化鳞状细胞癌",
+   "未分化腺癌",
+   "大细胞癌",
+   "类癌",
+   "粘液癌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q124",
+  "ch": 6,
+  "num": 124,
+  "stem": "累及整个大叶呈肺炎样外观的肺癌类型是",
+  "options": [
+   "低分化鳞状细胞癌",
+   "大细胞癌",
+   "小细胞癌",
+   "粘液癌",
+   "细支气管肺泡细胞癌"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q125",
+  "ch": 6,
+  "num": 125,
+  "stem": "可能来源与Ⅱ型肺泡上皮细胞的肺癌是",
+  "options": [
+   "腺癌",
+   "瘢痕癌",
+   "小细胞癌",
+   "细支气管肺泡细胞癌",
+   "腺样囊性癌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q126",
+  "ch": 6,
+  "num": 126,
+  "stem": "不符合隐性肺癌的描述是",
+  "options": [
+   "临床检查无明显肺癌体征",
+   "X 线检查未见阴影",
+   "病理证实为原位癌或早期侵润性癌",
+   "无淋巴结转移",
+   "痰细胞学检查癌细胞阴性"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q127",
+  "ch": 6,
+  "num": 127,
+  "stem": "不符合小细胞肺癌特点的描述是",
+  "options": [
+   "多发生于肺周边部",
+   "细胞小、密集排列，由结缔组织加以分隔",
+   "分化程度低、恶性度高",
+   "肿瘤细胞胞浆内出现神经内分泌颗粒",
+   "起源于嗜银细胞"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q128",
+  "ch": 6,
+  "num": 128,
+  "stem": "腺癌起源于",
+  "options": [
+   "主支气管粘膜上皮细胞",
+   "支气管腺体",
+   "小支气管粘膜上皮细胞",
+   "嗜银细胞",
+   "Ⅱ型肺泡上皮细胞"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q129",
+  "ch": 6,
+  "num": 129,
+  "stem": "不符合急性鼻炎的描述是",
+  "options": [
+   "由各种呼吸道病毒引起",
+   "可呈肉芽肿性炎",
+   "可由各种变应原引起",
+   "可呈浆液性炎",
+   "可呈化脓性炎"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q130",
+  "ch": 6,
+  "num": 130,
+  "stem": "“臭鼻症”指",
+  "options": [
+   "急性过敏性鼻炎",
+   "慢性肥厚性鼻炎",
+   "慢性萎缩性鼻炎",
+   "急性化脓性鼻炎",
+   "急性浆液性鼻炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q131",
+  "ch": 6,
+  "num": 131,
+  "stem": "鼻腔恶性肉芽肿实质上是指",
+  "options": [
+   "以巨噬细胞增生为主的炎性肉芽肿",
+   "Wegener 肉芽肿",
+   "血管中心型非霍奇金淋巴瘤",
+   "致死性中线肉芽肿",
+   "中线恶性网状细胞增生症"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q132",
+  "ch": 6,
+  "num": 132,
+  "stem": "符合鼻腔内翻性乳头状瘤的特点的是",
+  "options": [
+   "慢性炎症性增生",
+   "不易恶变",
+   "鳞状上皮团向间质内生长",
+   "与HPV 感染无关",
+   "术后不复发"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q133",
+  "ch": 6,
+  "num": 133,
+  "stem": "不符合扁桃体炎的描述是",
+  "options": [
+   "多由乙型溶血性链球菌引起",
+   "可呈急性化脓性扁桃体炎",
+   "可呈慢性肥大性扁桃体炎",
+   "可呈慢性纤维性扁桃体炎",
+   "中老年患者多见"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q134",
+  "ch": 6,
+  "num": 134,
+  "stem": "不符合鼻息肉的特点的是",
+  "options": [
+   "良性肿瘤",
+   "肉眼呈灰白色",
+   "间质水肿",
+   "腺体增生，并可呈囊状扩张",
+   "间质炎性细胞侵润"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q135",
+  "ch": 6,
+  "num": 135,
+  "stem": "不符合鼻窦炎的特点的是",
+  "options": [
+   "以上颌窦炎多见",
+   "可呈浆液性炎",
+   "可呈化脓性炎",
+   "可呈慢性炎",
+   "多由血源性细菌引起"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q136",
+  "ch": 6,
+  "num": 136,
+  "stem": "不符合咽炎的特点的是",
+  "options": [
+   "多由葡萄球菌引起",
+   "可呈纤维素性炎",
+   "可呈急性化脓性炎",
+   "可呈慢性肥厚性炎",
+   "可呈慢性萎缩性炎"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q137",
+  "ch": 6,
+  "num": 137,
+  "stem": "不符合特发性肺间质纤维化的描述是",
+  "options": [
+   "可能是一种自身免疫性疾病",
+   "早期表现为脱屑性间质性肺炎",
+   "晚期可形成蜂窝肺",
+   "蜂窝肺小囊腔由扩张的细支气管和融合的肺泡构成",
+   "蜂窝肺的囊壁由肺泡壁构成"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q138",
+  "ch": 6,
+  "num": 138,
+  "stem": "不符合特发性肺间质纤维化合并症的是",
+  "options": [
+   "肺气肿",
+   "肺心病",
+   "肺炎",
+   "肺癌",
+   "间皮瘤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q139",
+  "ch": 6,
+  "num": 139,
+  "stem": "符合特发性肺间质纤维化病因的描述是",
+  "options": [
+   "是一种自身免疫性疾病",
+   "是一种遗传病",
+   "是一种病毒感染性疾病",
+   "是一种原因不明的疾病",
+   "是一种职业病"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q140",
+  "ch": 6,
+  "num": 140,
+  "stem": "蜂窝肺是",
+  "options": [
+   "大叶性肺炎引起的肺肉质变",
+   "阻塞性肺气肿引起的肺病变",
+   "特发性肺间质纤维化引起的肺病变",
+   "矽肺引起的肺病变",
+   "农民肺引起的肺病变"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q141",
+  "ch": 6,
+  "num": 141,
+  "stem": "不符合成人呼吸窘迫症的描述是",
+  "options": [
+   "是一种肺的原发性疾病",
+   "表现为突发性进行性呼吸困难",
+   "肺泡毛细血管膜弥漫性损伤",
+   "病死率高达36%～68%",
+   "X 线检查两肺弥漫性浸润性阴影"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q142",
+  "ch": 6,
+  "num": 142,
+  "stem": "不符合成人呼吸窘迫症的病因是",
+  "options": [
+   "严重创伤",
+   "严重感染",
+   "休克",
+   "中毒",
+   "晚期癌症"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q143",
+  "ch": 6,
+  "num": 143,
+  "stem": "成人呼吸窘迫症的发病机制的中心环节是",
+  "options": [
+   "肺内淋巴细胞渗出",
+   "肺内单核细胞渗出",
+   "肺泡毛细血管膜弥漫性损伤",
+   "肺毛细血管内血小板聚集",
+   "肺表面活性物质减少"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q144",
+  "ch": 6,
+  "num": 144,
+  "stem": "成人呼吸窘迫症的特征性病理变化是",
+  "options": [
+   "肺水肿",
+   "透明膜形成",
+   "肺出血",
+   "肺纤维化",
+   "肺萎陷"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q145",
+  "ch": 6,
+  "num": 145,
+  "stem": "不符合喉癌的描述是",
+  "options": [
+   "腺癌少见",
+   "声门上癌转移率高",
+   "声带癌转移率高",
+   "声带癌最多见",
+   "鳞癌最多见"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q146",
+  "ch": 6,
+  "num": 146,
+  "stem": "不符合喉炎特点的描述是",
+  "options": [
+   "儿童急性喉炎可引起哮吼，甚至窒息",
+   "声带小结与长期用声过度或用声不当有关",
+   "慢性喉炎与吸烟关系密切",
+   "急性喉炎与病毒、细菌感染关系密切",
+   "声带小结易恶变，是一种癌前病变"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q147",
+  "ch": 6,
+  "num": 147,
+  "stem": "肺脓肿最常见的病原体是",
+  "options": [
+   "厌氧菌",
+   "需氧菌",
+   "革兰氏阴性菌",
+   "革兰氏阳性菌",
+   "兼性厌氧菌"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q148",
+  "ch": 6,
+  "num": 148,
+  "stem": "吸入性肺脓肿易发生于",
+  "options": [
+   "左上肺",
+   "左下肺",
+   "右上肺",
+   "右上肺腋亚段和右下肺上部",
+   "右下肺"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q149",
+  "ch": 6,
+  "num": 149,
+  "stem": "不符合肺脓肿的描述是",
+  "options": [
+   "吸入性肺脓肿常为多发",
+   "肺炎和支气管扩张引起的肺脓肿常为多发",
+   "可引起脓胸、脓气胸",
+   "可引起败血症",
+   "可引起支气管胸膜瘘"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q150",
+  "ch": 6,
+  "num": 150,
+  "stem": "符合癌性胸水的描述是",
+  "options": [
+   "比重大于1.020",
+   "可见多量淋巴细胞",
+   "可见多量中性粒细胞",
+   "可见肿瘤细胞",
+   "可见多量间皮细胞"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q151",
+  "ch": 6,
+  "num": 151,
+  "stem": "引起胸膜漏出的疾病是",
+  "options": [
+   "肺癌",
+   "肺梗死",
+   "肺结核",
+   "肺脓肿",
+   "肺淤血"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q152",
+  "ch": 6,
+  "num": 152,
+  "stem": "男性，50 岁，近一月来感到胸部胀闷，近3 天伴有气促、心慌。X 线检查，左胸腔大量积液，肺门部可见5×3cm 大小的阴影。查体：患者无发热，结核菌实验阴性。该患者胸水最可能为",
+  "options": [
+   "炎性渗出液",
+   "癌性胸水",
+   "胸腔积血",
+   "胸腔积脓",
+   "乳糜液"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q153",
+  "ch": 6,
+  "num": 153,
+  "stem": "emphysema",
+  "options": [
+   "肺气肿",
+   "肺梗死",
+   "肺结核",
+   "肺脓肿",
+   "肺淤血"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q154",
+  "ch": 6,
+  "num": 154,
+  "stem": "bronchopneumonia",
+  "options": [
+   "大叶性肺炎",
+   "支气管肺炎",
+   "间质性肺炎",
+   "腺泡中央型肺气肿",
+   "全腺泡型肺气肿"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q155",
+  "ch": 6,
+  "num": 155,
+  "stem": "nasopharyngeal carcinoma",
+  "options": [
+   "肺癌",
+   "鼻咽癌",
+   "喉癌",
+   "支气管癌",
+   "肺泡细胞癌"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q156",
+  "ch": 6,
+  "num": 156,
+  "stem": "asbestosis",
+  "options": [
+   "农民肺",
+   "矽肺",
+   "煤矽肺",
+   "尘肺",
+   "石棉肺"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q157",
+  "ch": 6,
+  "num": 157,
+  "stem": "chronic cor pulmonale",
+  "options": [
+   "慢性阻塞性肺气肿",
+   "慢性支气管炎",
+   "支气管扩张症",
+   "慢性肺纤维化",
+   "慢性肺源性心脏病"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q158",
+  "ch": 6,
+  "num": 158,
+  "stem": "respiratory distress syndrome",
+  "options": [
+   "特发性肺间质纤维化",
+   "呼吸窘迫综合征",
+   "肺副肿瘤综合征",
+   "上腔静脉综合征",
+   "交感神经麻痹综合征"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q159",
+  "ch": 6,
+  "num": 159,
+  "stem": "actinomycosis",
+  "options": [
+   "念珠菌病",
+   "组织胞浆菌病",
+   "曲菌病",
+   "放线菌病",
+   "球孢子菌病"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c06-q160",
+  "ch": 6,
+  "num": 160,
+  "stem": "mesothelioma",
+  "options": [
+   "胸膜炎",
+   "气胸",
+   "血胸",
+   "间皮瘤",
+   "错构瘤"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c12-q001",
+  "ch": 12,
+  "num": 1,
+  "stem": "红色神经元是指",
+  "options": [
+   "神经元萎缩",
+   "神经元尼氏小体溶解",
+   "神经元胞体固缩",
+   "神经元水肿",
+   "神经元坏死"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q002",
+  "ch": 12,
+  "num": 2,
+  "stem": "神经元胞浆或核内出现包含体的原因是",
+  "options": [
+   "病毒感染",
+   "细菌感染",
+   "立克次体感染",
+   "螺旋体感染",
+   "真菌感染"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q003",
+  "ch": 12,
+  "num": 3,
+  "stem": "Wallerian 变性是指",
+  "options": [
+   "神经元变性",
+   "神经元尼氏小体溶解",
+   "髓鞘崩解消失",
+   "轴突断裂后的一系列变化",
+   "神经原纤维缠结"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q004",
+  "ch": 12,
+  "num": 4,
+  "stem": "小胶质细胞吞噬变性、坏死神经细胞的现象，被称为",
+  "options": [
+   "卫星现象",
+   "嗜神经细胞现象",
+   "胶质瘢痕形成",
+   "包含体形成",
+   "胶质结节形成"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q005",
+  "ch": 12,
+  "num": 5,
+  "stem": "神经系统中可转化为格子细胞的是",
+  "options": [
+   "神经细胞",
+   "星形胶质细胞",
+   "小胶质细胞",
+   "室管膜细胞",
+   "施万细胞"
+  ],
+  "answer": "C",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q006",
+  "ch": 12,
+  "num": 6,
+  "stem": "构成胶质结节的细胞成分是",
+  "options": [
+   "神经细胞",
+   "星形胶质细胞",
+   "小胶质细胞",
+   "室管膜细胞",
+   "少突胶质细胞"
+  ],
+  "answer": "C",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q007",
+  "ch": 12,
+  "num": 7,
+  "stem": "围绕在变性、坏死神经元形成卫星现象的细胞是",
+  "options": [
+   "神经细胞",
+   "星形胶质细胞",
+   "小胶质细胞",
+   "室管膜细胞",
+   "少突胶质细胞"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q008",
+  "ch": 12,
+  "num": 8,
+  "stem": "卫星现象是指围绕变性、坏死神经元的少突胶质细胞数大于或等于",
+  "options": [
+   "1 个",
+   "2 个",
+   "3 个",
+   "4 个",
+   "5 个"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q009",
+  "ch": 12,
+  "num": 9,
+  "stem": "细胞毒性脑水肿的主要镜下改变是",
+  "options": [
+   "细胞体积增大、水样肿胀",
+   "细胞和血管周间隙增大",
+   "胶质瘢痕形成",
+   "胶质结节形成",
+   "髓鞘崩解消失"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q010",
+  "ch": 12,
+  "num": 10,
+  "stem": "血管源性脑水肿的主要镜下改变是",
+  "options": [
+   "细胞体积增大、水样肿胀",
+   "细胞和血管周间隙增大",
+   "胶质瘢痕形成",
+   "胶质结节形成",
+   "髓鞘崩解消失"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q011",
+  "ch": 12,
+  "num": 11,
+  "stem": "颅内压增高是指侧卧位时，颅内压持续超过",
+  "options": [
+   "0.5 kPa",
+   "1.0 kPa",
+   "1.5 kPa",
+   "2.0 kPa",
+   "2.5 kPa"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q012",
+  "ch": 12,
+  "num": 12,
+  "stem": "枕骨大孔疝可以引起",
+  "options": [
+   "同侧眼上视和内视障碍",
+   "扣带回受压",
+   "延髓受压",
+   "中脑和脑干受压",
+   "同侧肢体瘫痪"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q013",
+  "ch": 12,
+  "num": 13,
+  "stem": "大脑镰下疝可以引起",
+  "options": [
+   "同侧眼上视和内视障碍",
+   "扣带回受压",
+   "延髓受压",
+   "中脑和脑干受压",
+   "同侧肢体瘫痪"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q014",
+  "ch": 12,
+  "num": 14,
+  "stem": "小脑天幕疝不会引起",
+  "options": [
+   "同侧眼上视和内视障碍",
+   "扣带回受压",
+   "枕叶距状裂出血性梗死",
+   "中脑和脑干受压",
+   "同侧肢体瘫痪"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q015",
+  "ch": 12,
+  "num": 15,
+  "stem": "交通性脑积水可见于",
+  "options": [
+   "脉络丛乳头状瘤",
+   "室间孔阻塞",
+   "室管膜瘤",
+   "流行性脑脊髓膜炎",
+   "蛛网膜下腔出血"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q016",
+  "ch": 12,
+  "num": 16,
+  "stem": "对缺血缺氧最敏感的脑内细胞是",
+  "options": [
+   "神经元",
+   "星形胶质细胞",
+   "少突胶质细胞",
+   "室管膜细胞",
+   "小胶质细胞"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q017",
+  "ch": 12,
+  "num": 17,
+  "stem": "脑血流自动调节机制发生障碍的收缩压是",
+  "options": [
+   "＜50mmHg",
+   "＜60mmHg",
+   "＜70mmHg",
+   "＜80mmHg",
+   "＜90mmHg"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q018",
+  "ch": 12,
+  "num": 18,
+  "stem": "缺血缺氧引起脑组织发生病理组织学改变的时间是",
+  "options": [
+   "＞2h",
+   "＞4h",
+   "＞6h",
+   "＞12h",
+   "＞24h"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q019",
+  "ch": 12,
+  "num": 19,
+  "stem": "缺血性脑病最常累及的部位是",
+  "options": [
+   "血供边缘带",
+   "顶叶",
+   "颞叶",
+   "枕叶",
+   "脑干"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q020",
+  "ch": 12,
+  "num": 20,
+  "stem": "引起脑梗死最常见的原因是",
+  "options": [
+   "脑细小动脉硬化",
+   "脑动脉粥样硬化",
+   "脑动脉栓塞",
+   "先天性脑血管畸形",
+   "脑血管创伤"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q021",
+  "ch": 12,
+  "num": 21,
+  "stem": "脑栓塞的最常见的原因是",
+  "options": [
+   "脂肪栓塞",
+   "心源性栓子",
+   "血液高凝状态",
+   "空气栓塞",
+   "羊水栓塞"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q022",
+  "ch": 12,
+  "num": 22,
+  "stem": "脑出血的最常见原因是",
+  "options": [
+   "高血压病",
+   "血液病",
+   "动脉粥样硬化症",
+   "动脉瘤",
+   "脑动脉瘤"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q023",
+  "ch": 12,
+  "num": 23,
+  "stem": "脑出血最常累及的部位是",
+  "options": [
+   "脑室出血",
+   "小脑出血",
+   "基底节出血",
+   "中脑出血",
+   "脑桥出血"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q024",
+  "ch": 12,
+  "num": 24,
+  "stem": "原发性蛛网膜下腔出血的最常见原因是",
+  "options": [
+   "动静脉畸形",
+   "先天性囊状动脉瘤",
+   "血液病",
+   "脑动脉炎",
+   "脑底异常血管网"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q025",
+  "ch": 12,
+  "num": 25,
+  "stem": "高度恶性的星形胶质细胞瘤是",
+  "options": [
+   "纤维型星形胶质细胞瘤",
+   "肥胖型星形胶质细胞瘤",
+   "原浆型星形胶质细胞瘤",
+   "间变型星形胶质细胞瘤",
+   "多形性胶质母细胞瘤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q026",
+  "ch": 12,
+  "num": 26,
+  "stem": "据世界卫生组织的分类，属于Ⅲ级的星形胶质细胞瘤是",
+  "options": [
+   "纤维型星形胶质细胞瘤",
+   "肥胖型星形胶质细胞瘤",
+   "原浆型星形胶质细胞瘤",
+   "间变型星形胶质细胞瘤",
+   "多形性胶质母细胞瘤"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q027",
+  "ch": 12,
+  "num": 27,
+  "stem": "介于良恶性之间的星形胶质细胞瘤是",
+  "options": [
+   "纤维型星形胶质细胞瘤",
+   "肥胖型星形胶质细胞瘤",
+   "原浆型星形胶质细胞瘤",
+   "间变型星形胶质细胞瘤",
+   "多形性胶质母细胞瘤"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q028",
+  "ch": 12,
+  "num": 28,
+  "stem": "室管膜细胞瘤最常见于",
+  "options": [
+   "侧脑室",
+   "第三脑室",
+   "第四脑室",
+   "中脑水管",
+   "脊髓腰骶部"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q029",
+  "ch": 12,
+  "num": 29,
+  "stem": "髓母细胞瘤最常见于",
+  "options": [
+   "小脑引部",
+   "小脑半球",
+   "额叶",
+   "顶叶",
+   "枕叶"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q030",
+  "ch": 12,
+  "num": 30,
+  "stem": "髓母细胞瘤的组织学特点是",
+  "options": [
+   "瘤细胞呈栅栏状排列",
+   "肿瘤出血、坏死明显",
+   "瘤细胞形成纤维心菊形团",
+   "瘤细胞围绕血管形成菊形团",
+   "瘤细胞呈上皮样"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q031",
+  "ch": 12,
+  "num": 31,
+  "stem": "脑膜瘤最常见的部位是",
+  "options": [
+   "上矢状窦两侧",
+   "蝶骨底",
+   "嗅沟",
+   "脑室",
+   "椎管"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q032",
+  "ch": 12,
+  "num": 32,
+  "stem": "大多数脑膜瘤的起源于",
+  "options": [
+   "脉络丛上皮细胞",
+   "室管膜上皮细胞",
+   "蛛网膜颗粒细胞",
+   "血管内皮细胞",
+   "脑膜纤维母细胞"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q033",
+  "ch": 12,
+  "num": 33,
+  "stem": "多发性硬化属于",
+  "options": [
+   "肉芽肿性炎",
+   "继发性免疫缺陷病",
+   "原发性免疫缺陷病",
+   "自身免疫性疾病",
+   "获得性免疫缺陷病"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q034",
+  "ch": 12,
+  "num": 34,
+  "stem": "多发性硬化的中枢神经系统主要病变是",
+  "options": [
+   "白质脱髓鞘",
+   "血管周淋巴细胞、浆细胞浸润",
+   "病变区淋巴细胞浸润",
+   "病变区可见格子细胞",
+   "轴突肿胀、断裂"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q035",
+  "ch": 12,
+  "num": 35,
+  "stem": "Devic 病的脱髓鞘病变特点是",
+  "options": [
+   "主要累及视神经和脊髓",
+   "主要累及脑室周围白质",
+   "主要累及脑干白质",
+   "病变呈同心圆分布",
+   "主要累及小脑白质"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q036",
+  "ch": 12,
+  "num": 36,
+  "stem": "Balo 病的病变特点是",
+  "options": [
+   "小静脉周围淋巴细胞为主的炎细胞浸润",
+   "脱髓鞘带和正常髓鞘带呈同心圆分层排列",
+   "病变区可见格子细胞",
+   "轴突肿胀、断裂",
+   "病变区淋巴细胞浸润"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q037",
+  "ch": 12,
+  "num": 37,
+  "stem": "病情凶险的中枢神经脱髓鞘病是",
+  "options": [
+   "多发性硬化",
+   "同心圆性硬化",
+   "视神经脊髓炎",
+   "急性播散性脑脊髓炎",
+   "急性出血性白质脑炎"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q038",
+  "ch": 12,
+  "num": 38,
+  "stem": "急性播散性脑脊髓炎的病变特点是",
+  "options": [
+   "主要累及视神经和脊髓",
+   "主要累及脑室周围白质",
+   "主要累及脑干白质",
+   "CNS 弥漫受累",
+   "主要累及小脑白质"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q039",
+  "ch": 12,
+  "num": 39,
+  "stem": "急性出血性坏死性脑脊髓炎的病变特点是",
+  "options": [
+   "脑白质弥漫分布的点状出血",
+   "蛛网膜下腔出血",
+   "硬脑膜下出血",
+   "硬脑膜外出血",
+   "基底节出血"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c12-q040",
+  "ch": 12,
+  "num": 40,
+  "stem": "有关流行性乙型脑炎的主要病理变化，哪项是错误的？",
+  "options": [
+   "神经细胞的变性，坏死",
+   "筛状软化灶形成",
+   "淋巴细胞套袖状浸润",
+   "病变以小脑，延髓和桥脑最严重",
+   "胶质结节"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

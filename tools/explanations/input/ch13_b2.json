@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c13-q041",
+  "ch": 13,
+  "num": 41,
+  "stem": "伤寒病的肠道病变特点是",
+  "options": [
+   "好发于结肠",
+   "不累及肠系膜淋巴结",
+   "形成与肠长轴平行的椭圆形溃疡",
+   "溃疡愈合后形成瘢痕引起肠狭窄",
+   "病变愈复后不会再次复发"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q042",
+  "ch": 13,
+  "num": 42,
+  "stem": "伤寒小结的主要细胞是",
+  "options": [
+   "类上皮细胞",
+   "多核巨细胞",
+   "淋巴细胞",
+   "巨噬细胞",
+   "浆细胞"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q043",
+  "ch": 13,
+  "num": 43,
+  "stem": "伤寒病人肥达反应（Widal reaction）阳性出现于病程的",
+  "options": [
+   "第一周以后",
+   "第二周以后",
+   "第三周以后",
+   "第四周以后",
+   "第五周以后"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q044",
+  "ch": 13,
+  "num": 44,
+  "stem": "伤寒病的潜伏期，伤寒杆菌寄生、繁殖的细胞是",
+  "options": [
+   "淋巴细胞",
+   "巨噬细胞",
+   "中性粒细胞",
+   "嗜酸粒细胞",
+   "浆细胞"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q045",
+  "ch": 13,
+  "num": 45,
+  "stem": "伤寒带菌者，伤寒杆菌寄生、繁殖的器官是",
+  "options": [
+   "回肠下段",
+   "淋巴结",
+   "胆囊",
+   "肝脏",
+   "脾脏"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q046",
+  "ch": 13,
+  "num": 46,
+  "stem": "伤寒小结一般不发生在",
+  "options": [
+   "回肠",
+   "脾脏",
+   "骨髓",
+   "胆囊",
+   "肝脏"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q047",
+  "ch": 13,
+  "num": 47,
+  "stem": "不符合伤寒的描述是",
+  "options": [
+   "可引起肠出血和肠穿孔",
+   "可引起支气管肺炎",
+   "可引起心肌炎",
+   "可引起胆囊炎",
+   "可引起肾盂肾炎"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q048",
+  "ch": 13,
+  "num": 48,
+  "stem": "不符合伤寒杆菌的描述是",
+  "options": [
+   "革蓝染色阳性菌",
+   "有强烈的内毒素",
+   "经口感染",
+   "O 和H 抗原的抗原性较强",
+   "肥达反应可辅助临床诊断"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q049",
+  "ch": 13,
+  "num": 49,
+  "stem": "肠伤寒形成",
+  "options": [
+   "环形溃疡",
+   "烧瓶状溃疡",
+   "与肠的长轴平行的椭圆形溃疡",
+   "火山口状溃疡",
+   "大小不等、形态不一的浅溃疡"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q050",
+  "ch": 13,
+  "num": 50,
+  "stem": "伤寒的传染途径是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "经血液传播",
+   "性传播",
+   "内源性感染"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q051",
+  "ch": 13,
+  "num": 51,
+  "stem": "伤寒肠道病变的好发部位是",
+  "options": [
+   "空肠",
+   "回肠下段",
+   "回盲部",
+   "横结肠",
+   "乙状结肠"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q052",
+  "ch": 13,
+  "num": 52,
+  "stem": "伤寒细胞是指",
+  "options": [
+   "类上皮细胞",
+   "多核巨细胞",
+   "泡沫细胞",
+   "浆细胞",
+   "吞噬伤寒杆菌、淋巴细胞、红细胞的巨噬细胞"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q053",
+  "ch": 13,
+  "num": 53,
+  "stem": "伤寒的合并症不包括",
+  "options": [
+   "肠出血",
+   "肠穿孔",
+   "支气管肺炎",
+   "大叶性肺炎",
+   "中毒性心肌炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q054",
+  "ch": 13,
+  "num": 54,
+  "stem": "伤寒可引起心肌的病变是",
+  "options": [
+   "细菌性心肌炎",
+   "中毒性心肌炎",
+   "心肌梗死",
+   "心肌肥大",
+   "肉芽肿性心肌炎"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q055",
+  "ch": 13,
+  "num": 55,
+  "stem": "伤寒并发肠穿孔和出血容易发生在",
+  "options": [
+   "潜伏期",
+   "髓样肿胀期",
+   "坏死期",
+   "溃疡期",
+   "愈合期"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q056",
+  "ch": 13,
+  "num": 56,
+  "stem": "不符合伤寒的临床表现的是",
+  "options": [
+   "持续高热",
+   "肝脾肿大",
+   "外周血白细胞计数增高",
+   "皮肤玫瑰疹",
+   "相对缓脉"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q057",
+  "ch": 13,
+  "num": 57,
+  "stem": "细菌性痢疾传播途径是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "经血液传播",
+   "性传播",
+   "内源性感染"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q058",
+  "ch": 13,
+  "num": 58,
+  "stem": "细菌性痢疾的肠道病变特点是",
+  "options": [
+   "出血性炎",
+   "蜂窝组织炎",
+   "假膜性炎",
+   "肉芽肿性炎",
+   "浆液性炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q059",
+  "ch": 13,
+  "num": 59,
+  "stem": "细菌性痢疾的临床表现不包括",
+  "options": [
+   "发热",
+   "压痛、反跳痛",
+   "腹泻",
+   "脓血便",
+   "里急后重"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q060",
+  "ch": 13,
+  "num": 60,
+  "stem": "细菌性痢疾可引起",
+  "options": [
+   "环形溃疡",
+   "烧瓶状溃疡",
+   "与肠的长轴平行的椭圆形溃疡",
+   "火山口状溃疡",
+   "大小不等、形态不一的浅溃疡"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q061",
+  "ch": 13,
+  "num": 61,
+  "stem": "急性细菌性痢疾可引起",
+  "options": [
+   "滤泡性肠炎",
+   "肠壁的蜂窝织炎",
+   "肠壁的出血性梗死",
+   "肠壁肉芽肿形成",
+   "肠梗阻"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q062",
+  "ch": 13,
+  "num": 62,
+  "stem": "中毒型细菌性痢疾的特点是",
+  "options": [
+   "常好发生于老年人",
+   "常由毒力强的志贺氏菌引起",
+   "有明显的腹泻及脓血便",
+   "可以出现滤泡性肠炎的变化",
+   "容易转为慢性细菌性痢疾"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q063",
+  "ch": 13,
+  "num": 63,
+  "stem": "男性，7 岁，因饮食不洁，1 天来发热、腹痛、腹泻、脓血便。大便检查RBC、 WBC 满视野，并有脓球。符合该患者疾病的描述是",
+  "options": [
+   "直肠粘膜高度充血、水肿、增厚",
+   "直肠粘膜大量纤维素及中性粒细胞渗出，构成伪膜",
+   "直肠粘膜粘膜多数浅表溃疡形成",
+   "直肠粘膜炎症细胞浸润",
+   "以上病变都存在"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q064",
+  "ch": 13,
+  "num": 64,
+  "stem": "急性细菌性痢疾的肠粘膜表面的假膜不具有",
+  "options": [
+   "纤维素",
+   "坏死组织",
+   "中性粒细胞",
+   "细菌",
+   "真菌"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q065",
+  "ch": 13,
+  "num": 65,
+  "stem": "流行性乙型脑炎是",
+  "options": [
+   "化脓性炎症",
+   "变质性炎症",
+   "纤维素性炎症",
+   "浆液性炎症",
+   "肉芽肿性炎症"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q066",
+  "ch": 13,
+  "num": 66,
+  "stem": "流行性乙型脑炎的主要病理变化是",
+  "options": [
+   "神经细胞变性坏死",
+   "蛛网膜下腔积脓",
+   "肉芽肿形成",
+   "微小动脉瘤形成",
+   "脑疝形成"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q067",
+  "ch": 13,
+  "num": 67,
+  "stem": "流行性乙型脑炎的主要侵犯部位是",
+  "options": [
+   "脊髓灰质",
+   "延脑",
+   "小脑",
+   "大脑灰质及神经核团",
+   "神经节"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q068",
+  "ch": 13,
+  "num": 68,
+  "stem": "符合流行性乙型脑炎的描述是",
+  "options": [
+   "经呼吸道传播",
+   "冬春发病",
+   "可发生华弗综合征",
+   "可引起智力低下",
+   "克氏症阳性"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q069",
+  "ch": 13,
+  "num": 69,
+  "stem": "不符合流行性乙型脑炎的描述是",
+  "options": [
+   "大脑内有软化灶形成",
+   "淋巴细胞和单核细胞浸润并有血管套形成",
+   "大脑神经元变性坏死",
+   "蛛网膜下腔大量白细胞",
+   "小胶质细胞结节形成"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q070",
+  "ch": 13,
+  "num": 70,
+  "stem": "流行性乙型脑炎的病原体是",
+  "options": [
+   "RNA 病毒",
+   "细菌",
+   "真菌",
+   "支原体",
+   "DNA 病毒"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q071",
+  "ch": 13,
+  "num": 71,
+  "stem": "流行性乙型脑炎的传播途径是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "经血液传播",
+   "性传播",
+   "蚊虫传播"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q072",
+  "ch": 13,
+  "num": 72,
+  "stem": "流行性乙型脑炎的患者多为",
+  "options": [
+   "男性",
+   "女性",
+   "儿童",
+   "成人",
+   "老人"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q073",
+  "ch": 13,
+  "num": 73,
+  "stem": "流行性乙型脑炎的病变最轻的部位是",
+  "options": [
+   "大脑皮质",
+   "基底节",
+   "丘脑",
+   "中脑",
+   "脊髓"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q074",
+  "ch": 13,
+  "num": 74,
+  "stem": "不属于流行性乙型脑炎的病变是",
+  "options": [
+   "血管周围淋巴细胞浸润及血管套形成",
+   "筛网状软化灶",
+   "蛛网膜下腔中性粒细胞浸润",
+   "胶质结节形成",
+   "小脑蒲肯野细胞大量丢失"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q075",
+  "ch": 13,
+  "num": 75,
+  "stem": "不符合流行性乙型脑炎的临床表现是",
+  "options": [
+   "嗜睡",
+   "昏迷",
+   "角弓反张",
+   "头痛",
+   "呕吐"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q076",
+  "ch": 13,
+  "num": 76,
+  "stem": "不符合流行性乙型脑炎的预后的描述是",
+  "options": [
+   "可引起痴呆",
+   "可引起语言障碍",
+   "可引起智力低下",
+   "可引起脑积水",
+   "可引起肢体瘫痪"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q077",
+  "ch": 13,
+  "num": 77,
+  "stem": "不符合流行性脑脊髓膜炎的临床表现是",
+  "options": [
+   "颈强直",
+   "脑脊液淋巴细胞增多",
+   "角弓反张",
+   "头痛",
+   "呕吐"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q078",
+  "ch": 13,
+  "num": 78,
+  "stem": "不符合流行性脑脊髓膜炎的预后的是",
+  "options": [
+   "大多可痊愈",
+   "可引起脑积水",
+   "可引起面神经麻痹",
+   "常引起智力低下",
+   "可引起耳聋"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q079",
+  "ch": 13,
+  "num": 79,
+  "stem": "流行性脑脊髓膜炎的病原体是",
+  "options": [
+   "RNA 病毒",
+   "细菌",
+   "真菌",
+   "支原体",
+   "DNA 病毒"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q080",
+  "ch": 13,
+  "num": 80,
+  "stem": "属于脑膜刺激症状的是",
+  "options": [
+   "Kernig 症",
+   "耳聋",
+   "面神经麻痹",
+   "头痛",
+   "呕吐"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

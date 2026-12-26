@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c13-q081",
+  "ch": 13,
+  "num": 81,
+  "stem": "流行性脑膜炎的主要病理变化是",
+  "options": [
+   "软化灶形成",
+   "神经细胞变性坏死",
+   "淋巴细胞血管周围套状浸润",
+   "蛛网膜下腔积脓",
+   "小胶质细胞结节状增生"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q082",
+  "ch": 13,
+  "num": 82,
+  "stem": "流行性脑膜炎属",
+  "options": [
+   "变质性炎症",
+   "增生性炎症",
+   "化脓性炎症",
+   "浆液性炎症",
+   "肉芽肿性炎症"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q083",
+  "ch": 13,
+  "num": 83,
+  "stem": "流行性脑膜炎主要侵犯",
+  "options": [
+   "硬脑膜外",
+   "硬脑膜",
+   "软脑膜",
+   "大脑皮质",
+   "蛛网膜和软脑膜"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q084",
+  "ch": 13,
+  "num": 84,
+  "stem": "导致脑疝的大脑疾病是",
+  "options": [
+   "流行性乙型脑炎",
+   "脑水肿",
+   "脑出血",
+   "脑内肿瘤",
+   "以上都可能"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q085",
+  "ch": 13,
+  "num": 85,
+  "stem": "不符合流行性脑膜炎的描述是",
+  "options": [
+   "皮肤、粘膜有出血点和瘀斑",
+   "脑软化灶形成",
+   "脑疝形成",
+   "高热、头痛、呕吐",
+   "脑膜刺激症明显"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q086",
+  "ch": 13,
+  "num": 86,
+  "stem": "不符合流行性脑膜炎的描述是",
+  "options": [
+   "可引起脑膜刺激症",
+   "可引起颅内压升高症状",
+   "可引起脑脊液浑浊或脓样",
+   "常引起神经细胞变性坏死",
+   "可引起皮肤瘀点和瘀斑"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q087",
+  "ch": 13,
+  "num": 87,
+  "stem": "流行性脑膜炎的病变",
+  "options": [
+   "以脑底部最明显",
+   "以脑顶部最明显",
+   "以大脑灰质最明显",
+   "以脊髓灰质前角最明显",
+   "主要累及Willis 环和大脑中动脉"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q088",
+  "ch": 13,
+  "num": 88,
+  "stem": "不符合暴发性脑膜炎双球菌性败血症的描述是",
+  "options": [
+   "皮肤和粘膜出现淤点和淤斑",
+   "双侧肾上腺广泛出血",
+   "蛛网膜下腔大量脓性渗出物",
+   "高热、头痛、呕吐",
+   "可发生周围循环衰竭"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q089",
+  "ch": 13,
+  "num": 89,
+  "stem": "脊髓灰质炎的病变",
+  "options": [
+   "以脑底部最明显",
+   "以脑顶部最明显",
+   "以大脑灰质最明显",
+   "以脊髓灰质前角最明显",
+   "以小脑最明显"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q090",
+  "ch": 13,
+  "num": 90,
+  "stem": "脊髓灰质炎最主要的传播途径是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "经血液传播",
+   "性传播",
+   "蚊虫传播"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q091",
+  "ch": 13,
+  "num": 91,
+  "stem": "不符合脊髓灰质炎的病变特点的是",
+  "options": [
+   "以脊髓腰膨大最为严重",
+   "以脊髓颈膨大最为严重",
+   "主要累及运动神经元",
+   "神经元变性坏死",
+   "中性粒细胞和淋巴细胞浸润"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q092",
+  "ch": 13,
+  "num": 92,
+  "stem": "脊髓灰质炎的病原体是",
+  "options": [
+   "RNA 病毒",
+   "细菌",
+   "真菌",
+   "支原体",
+   "DNA 病毒"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q093",
+  "ch": 13,
+  "num": 93,
+  "stem": "脊髓灰质炎病变最轻的部位是",
+  "options": [
+   "脊髓腰膨大",
+   "脊髓颈膨大",
+   "延髓",
+   "脑桥",
+   "大脑皮质"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q094",
+  "ch": 13,
+  "num": 94,
+  "stem": "脊髓灰质炎引起下肢麻痹主要是由于",
+  "options": [
+   "充血水肿",
+   "胶质瘢痕形成",
+   "小胶质细胞增生",
+   "运动神经元变性坏死",
+   "中性粒细胞浸润"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q095",
+  "ch": 13,
+  "num": 95,
+  "stem": "脊髓灰质炎病毒感染的大多数表现为",
+  "options": [
+   "隐性感染",
+   "轻型",
+   "非麻痹型",
+   "麻痹型",
+   "显性感染"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q096",
+  "ch": 13,
+  "num": 96,
+  "stem": "脊髓灰质炎病毒感染最少引起",
+  "options": [
+   "隐性感染",
+   "轻型",
+   "非麻痹型",
+   "麻痹型",
+   "显性感染"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q097",
+  "ch": 13,
+  "num": 97,
+  "stem": "麻风病最常见的类型是",
+  "options": [
+   "结核样型麻风",
+   "瘤型麻风",
+   "界线类偏结核型麻风",
+   "界线类偏瘤型麻风",
+   "未定类麻风"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q098",
+  "ch": 13,
+  "num": 98,
+  "stem": "麻风的早期诊断依赖于",
+  "options": [
+   "血液检查",
+   "分泌物检查",
+   "粪便检查",
+   "尿液检查",
+   "活体组织检查"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q099",
+  "ch": 13,
+  "num": 99,
+  "stem": "麻风细胞来源于",
+  "options": [
+   "中性粒细胞",
+   "淋巴细胞",
+   "巨噬细胞",
+   "浆细胞",
+   "肥大细胞"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q100",
+  "ch": 13,
+  "num": 100,
+  "stem": "麻风的传染途径主要是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "密切接触传播",
+   "性传播",
+   "蚊虫传播"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q101",
+  "ch": 13,
+  "num": 101,
+  "stem": "最易查见麻风杆菌和最具传染性的麻风类型是",
+  "options": [
+   "结核样型麻风",
+   "瘤型麻风",
+   "未定类麻风",
+   "界限类麻风偏瘤型",
+   "界限类麻风偏结核样型"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q102",
+  "ch": 13,
+  "num": 102,
+  "stem": "麻风病属于",
+  "options": [
+   "纤维素性炎",
+   "变质性炎",
+   "肉芽肿性炎",
+   "浆液性炎",
+   "化脓性炎"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q103",
+  "ch": 13,
+  "num": 103,
+  "stem": "麻风病的传播途径主要是",
+  "options": [
+   "接触传播",
+   "蚊虫传播",
+   "消化道传播",
+   "呼吸道传播",
+   "经血传播"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q104",
+  "ch": 13,
+  "num": 104,
+  "stem": "麻风病患者四肢畸形是由于",
+  "options": [
+   "多发性肌炎",
+   "纤维素性关节炎",
+   "瘢痕形成",
+   "神经损害",
+   "血栓闭塞性脉管炎"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q105",
+  "ch": 13,
+  "num": 105,
+  "stem": "肠阿米巴病最常发生在",
+  "options": [
+   "空肠",
+   "回肠",
+   "盲肠和升结肠",
+   "横结肠",
+   "乙状结肠和直肠"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q106",
+  "ch": 13,
+  "num": 106,
+  "stem": "溶组织内阿米巴滋养体对组织的破坏主要通过",
+  "options": [
+   "水解酶作用",
+   "毒素作用",
+   "继发细菌感染",
+   "机械损伤作用",
+   "吞噬作用"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q107",
+  "ch": 13,
+  "num": 107,
+  "stem": "不属于肠阿米巴病的并发症为",
+  "options": [
+   "肺脓肿",
+   "脑脓肿",
+   "肝脓肿",
+   "结肠癌",
+   "肠狭窄"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q108",
+  "ch": 13,
+  "num": 108,
+  "stem": "肠阿米巴病溃疡的特点是",
+  "options": [
+   "环形溃疡",
+   "烧瓶状溃疡",
+   "与肠的长轴平行的椭圆形溃疡",
+   "火山口状溃疡",
+   "大小不等、形态不一的浅溃疡"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q109",
+  "ch": 13,
+  "num": 109,
+  "stem": "阿米巴滋养体所引起的组织坏死为",
+  "options": [
+   "凝固性坏死",
+   "干酪样坏死",
+   "纤维素样坏死",
+   "液化性坏死",
+   "湿性坏疽"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q110",
+  "ch": 13,
+  "num": 110,
+  "stem": "诊断肠阿米巴病的依据是",
+  "options": [
+   "肠穿孔",
+   "暗红色、糊状大便",
+   "大便检查可见阿米巴滋养体",
+   "腹泻",
+   "里急后重"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q111",
+  "ch": 13,
+  "num": 111,
+  "stem": "诊断阿米巴肝脓肿的依据是",
+  "options": [
+   "多发性脓肿",
+   "多位于肝右叶",
+   "脓液呈果酱样",
+   "脓肿壁呈破絮样",
+   "脓肿周围组织可见阿米巴滋养体"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q112",
+  "ch": 13,
+  "num": 112,
+  "stem": "阿米巴病的传播途径是",
+  "options": [
+   "消化道传播",
+   "呼吸道传播",
+   "密切接触传播",
+   "性传播",
+   "蚊虫传播"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q113",
+  "ch": 13,
+  "num": 113,
+  "stem": "血吸虫病对机体影响最严重的病变是",
+  "options": [
+   "尾蚴性皮炎",
+   "童虫引起的肺病变",
+   "成虫引起的静脉内膜炎",
+   "虫卵引起的虫卵结节",
+   "成虫引起的贫血"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q114",
+  "ch": 13,
+  "num": 114,
+  "stem": "血吸虫病的虫卵结节中，不具备的成分是",
+  "options": [
+   "干酪性坏死",
+   "类上皮细胞",
+   "多核巨细胞",
+   "淋巴、单核细胞",
+   "嗜酸性粒细胞"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q115",
+  "ch": 13,
+  "num": 115,
+  "stem": "侵入人体皮肤引起血吸虫病的是",
+  "options": [
+   "虫卵",
+   "毛蚴",
+   "胞蚴",
+   "尾蚴",
+   "成虫"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q116",
+  "ch": 13,
+  "num": 116,
+  "stem": "易并发结肠癌的疾病是",
+  "options": [
+   "阿米巴病",
+   "血吸虫病",
+   "细菌性痢疾",
+   "伤寒",
+   "肠结核"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q117",
+  "ch": 13,
+  "num": 117,
+  "stem": "肠道血吸虫病，一般不发生",
+  "options": [
+   "肠粘膜溃疡",
+   "肠粘膜息肉",
+   "肠粘膜虫卵结节形成",
+   "肠穿孔",
+   "肠壁增厚、肠腔狭窄"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q118",
+  "ch": 13,
+  "num": 118,
+  "stem": "我国流行的血吸虫病是",
+  "options": [
+   "曼氏血吸虫",
+   "埃及血吸虫",
+   "日本血吸虫",
+   "湄公血吸虫",
+   "间插血吸虫"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q119",
+  "ch": 13,
+  "num": 119,
+  "stem": "日本血吸虫引起肉芽肿病变的是",
+  "options": [
+   "虫卵",
+   "毛蚴",
+   "尾蚴",
+   "童虫",
+   "成虫"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c13-q120",
+  "ch": 13,
+  "num": 120,
+  "stem": "日本血吸虫病引起的肝硬化为",
+  "options": [
+   "胆汁性肝硬化",
+   "门脉性肝硬化",
+   "坏死后性肝硬化",
+   "干线型肝硬化",
+   "淤血性肝硬化"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]

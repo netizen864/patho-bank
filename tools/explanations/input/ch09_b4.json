@@ -1,0 +1,682 @@
+[
+ {
+  "id": "c09-q121",
+  "ch": 9,
+  "num": 121,
+  "stem": "符合前列腺癌的描述是",
+  "options": [
+   "对放射线敏感",
+   "鳞癌多见",
+   "容易转移到脊椎",
+   "青年患者多见",
+   "产生碱性磷酸酶"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q122",
+  "ch": 9,
+  "num": 122,
+  "stem": "前列腺癌的肿瘤标记物是",
+  "options": [
+   "碱性磷酸酶",
+   "酸性磷酸酶",
+   "ATP 酶",
+   "淀粉酶",
+   "琥珀酸脱氢酶"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q123",
+  "ch": 9,
+  "num": 123,
+  "stem": "前列腺癌最常见的好发部位是",
+  "options": [
+   "外区",
+   "后叶",
+   "中叶",
+   "前叶",
+   "两叶以上"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q124",
+  "ch": 9,
+  "num": 124,
+  "stem": "前列腺癌最常见的组织学类型是",
+  "options": [
+   "移行细胞癌",
+   "腺鳞癌",
+   "鳞状细胞癌",
+   "腺癌",
+   "透明细胞癌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q125",
+  "ch": 9,
+  "num": 125,
+  "stem": "前列腺癌最常见的组织学类型是",
+  "options": [
+   "移行细胞癌",
+   "腺鳞癌",
+   "鳞状细胞癌",
+   "高分化腺癌",
+   "低分化腺癌"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q126",
+  "ch": 9,
+  "num": 126,
+  "stem": "前列腺癌的肿瘤标记物是",
+  "options": [
+   "癌胚抗原",
+   "甲胎蛋白",
+   "碱性磷酸酶",
+   "淀粉酶",
+   "前列腺特异性抗原"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q127",
+  "ch": 9,
+  "num": 127,
+  "stem": "不符合前列腺癌的描述是",
+  "options": [
+   "老年患者多见",
+   "多发生于前列腺外区",
+   "多为高分化腺癌",
+   "可引起排尿困难",
+   "多继发于前列腺增生"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q128",
+  "ch": 9,
+  "num": 128,
+  "stem": "符合前列腺癌扩散的描述是",
+  "options": [
+   "可直接侵犯周围器官",
+   "可转移到髂内、髂外淋巴结",
+   "可转移到腹股沟淋巴结",
+   "可转移到肺",
+   "骨转移少见"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q129",
+  "ch": 9,
+  "num": 129,
+  "stem": "前列腺增生最常见于",
+  "options": [
+   "内区",
+   "后叶",
+   "前叶",
+   "两侧叶",
+   "两叶以上"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q130",
+  "ch": 9,
+  "num": 130,
+  "stem": "不符合前列腺增生症的病理变化是",
+  "options": [
+   "前列腺腺上皮异型性显著",
+   "前列腺腺体增生",
+   "前列腺间质纤维组织增生",
+   "前列腺平滑肌增生",
+   "前列腺腺体肥大"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q131",
+  "ch": 9,
+  "num": 131,
+  "stem": "在前列腺增生症发生中，最重要的激素是",
+  "options": [
+   "双氢睾丸酮",
+   "促性腺激素",
+   "生长激素",
+   "雌激素",
+   "泌乳素"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q132",
+  "ch": 9,
+  "num": 132,
+  "stem": "前列腺增生症最常见的临床症状是",
+  "options": [
+   "血尿",
+   "蛋白尿",
+   "尿频、尿急、尿痛",
+   "排尿困难",
+   "脓尿"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q133",
+  "ch": 9,
+  "num": 133,
+  "stem": "不符合前列腺增生症的描述是",
+  "options": [
+   "老年患者多见",
+   "多发生于前列腺内区",
+   "可继发尿路感染",
+   "常引起排尿困难",
+   "多引起前列腺癌发生"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q134",
+  "ch": 9,
+  "num": 134,
+  "stem": "不符合前列腺增生症的描述是",
+  "options": [
+   "中青年患者多见",
+   "多发生于前列腺内区",
+   "可继发尿路感染",
+   "常引起排尿困难",
+   "属良性增生性病变"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q135",
+  "ch": 9,
+  "num": 135,
+  "stem": "不符合前列腺增生症的描述是",
+  "options": [
+   "老年患者多见",
+   "多发生于前列腺内区",
+   "属癌前病变",
+   "常引起排尿困难",
+   "可继发尿路感染"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q136",
+  "ch": 9,
+  "num": 136,
+  "stem": "不符合前列腺增生症的病理变化是",
+  "options": [
+   "多累及前列腺外区",
+   "前列腺腺体增生",
+   "前列腺间质纤维组织增生",
+   "前列腺平滑肌增生",
+   "前列腺腺体肥大"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q137",
+  "ch": 9,
+  "num": 137,
+  "stem": "男性，30 岁，左侧睾丸逐渐肿大2 个月，近来常咳嗽、咯血，体检时发现左侧睾丸比正常大3 倍，胸部拍片见左肺有3cm×4cm 阴影，肺叶切除见肿瘤由两种滋养细胞组成。睾丸肿瘤可能是",
+  "options": [
+   "精原细胞瘤",
+   "胚胎性癌",
+   "内胚窦瘤",
+   "绒毛膜癌",
+   "恶性畸胎瘤"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q138",
+  "ch": 9,
+  "num": 138,
+  "stem": "睾丸肿瘤中对放射治疗最敏感的是",
+  "options": [
+   "精原细胞瘤",
+   "胚胎性癌",
+   "内胚窦瘤",
+   "绒毛膜癌",
+   "恶性畸胎瘤"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q139",
+  "ch": 9,
+  "num": 139,
+  "stem": "睾丸的性索间质性肿瘤是",
+  "options": [
+   "精原细胞瘤",
+   "间质细胞瘤",
+   "内胚窦瘤",
+   "绒毛膜癌",
+   "恶性畸胎瘤"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q140",
+  "ch": 9,
+  "num": 140,
+  "stem": "与隐睾关系密切的肿瘤是",
+  "options": [
+   "精原细胞瘤",
+   "胚胎性癌",
+   "内胚窦瘤",
+   "绒毛膜癌",
+   "恶性畸胎瘤"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q141",
+  "ch": 9,
+  "num": 141,
+  "stem": "不符合睾丸精原细胞瘤的描述是",
+  "options": [
+   "隐睾患者发病率高",
+   "睾丸肿大",
+   "肿瘤实性、鱼肉状",
+   "肿瘤细胞体积大、形态较一致",
+   "常转移到腹股沟淋巴结"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q142",
+  "ch": 9,
+  "num": 142,
+  "stem": "引起HCG 升高的睾丸肿瘤是",
+  "options": [
+   "内胚窦瘤",
+   "胚胎性癌",
+   "间质细胞瘤",
+   "精原细胞瘤",
+   "恶性畸胎瘤"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q143",
+  "ch": 9,
+  "num": 143,
+  "stem": "引起AFP 升高的睾丸肿瘤是",
+  "options": [
+   "间质细胞瘤",
+   "胚胎性癌",
+   "绒毛膜癌",
+   "精原细胞瘤",
+   "恶性畸胎瘤"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q144",
+  "ch": 9,
+  "num": 144,
+  "stem": "不符合睾丸胚胎性癌的描述是",
+  "options": [
+   "对放射线敏感",
+   "恶性度高",
+   "癌组织结构多样",
+   "转移到髂内、髂总淋巴结",
+   "转移到肝、肺等器官"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q145",
+  "ch": 9,
+  "num": 145,
+  "stem": "阴茎龟头的Queyrat 增殖性红斑属于",
+  "options": [
+   "瘤样病变",
+   "癌前病变",
+   "原位癌",
+   "早期侵润性癌",
+   "良性肿瘤"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q146",
+  "ch": 9,
+  "num": 146,
+  "stem": "引起睾丸树胶样肿的疾病是",
+  "options": [
+   "肉芽肿性睾丸炎",
+   "睾丸结核",
+   "睾丸梅毒",
+   "腮腺炎性睾丸炎",
+   "隐睾症"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q147",
+  "ch": 9,
+  "num": 147,
+  "stem": "阴茎癌常可早期转移到",
+  "options": [
+   "腹股沟淋巴结",
+   "腹膜后淋巴结",
+   "盆腔淋巴结",
+   "髂外淋巴结",
+   "主动脉旁淋巴结"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q148",
+  "ch": 9,
+  "num": 148,
+  "stem": "梅毒可引起",
+  "options": [
+   "软性下疳",
+   "硬性下疳",
+   "精子肉芽肿",
+   "肉芽肿性睾丸炎",
+   "糜烂性龟头炎"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q149",
+  "ch": 9,
+  "num": 149,
+  "stem": "男性生殖系统结核最常累及",
+  "options": [
+   "睾丸",
+   "附睾",
+   "输精管",
+   "精囊",
+   "前列腺"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q150",
+  "ch": 9,
+  "num": 150,
+  "stem": "引起阴茎癌的病毒是",
+  "options": [
+   "HIV",
+   "CMV",
+   "HBV",
+   "HPV",
+   "HCV"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q151",
+  "ch": 9,
+  "num": 151,
+  "stem": "符合阴茎癌的描述是",
+  "options": [
+   "多为低分化鳞癌",
+   "多见于包皮过长患者",
+   "早期发生血道转移",
+   "与HPV 感染无关",
+   "与吸烟有关"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q152",
+  "ch": 9,
+  "num": 152,
+  "stem": "不符合阴茎癌的描述是",
+  "options": [
+   "多为低分化鳞癌",
+   "多见于包皮过长患者",
+   "以淋巴道转移为主",
+   "与HPV 感染有关",
+   "可侵犯阴茎海绵体"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q153",
+  "ch": 9,
+  "num": 153,
+  "stem": "condyloma acuminatum",
+  "options": [
+   "阴茎癌",
+   "胚胎性癌",
+   "尖锐湿疣",
+   "硬化性苔癣",
+   "子宫内膜异位症"
+  ],
+  "answer": "C",
+  "orig": "C",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q154",
+  "ch": 9,
+  "num": 154,
+  "stem": "endometriosis",
+  "options": [
+   "阴茎癌",
+   "胚胎性癌",
+   "尖锐湿疣",
+   "硬化性苔癣",
+   "子宫内膜异位症"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q155",
+  "ch": 9,
+  "num": 155,
+  "stem": "hydatidiform mole",
+  "options": [
+   "葡萄胎",
+   "胚胎性癌",
+   "尖锐湿疣",
+   "硬化性苔癣",
+   "子宫内膜异位"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q156",
+  "ch": 9,
+  "num": 156,
+  "stem": "borderline serous cystadenoma",
+  "options": [
+   "交界性浆液性囊腺瘤",
+   "交界性粘液性囊腺瘤",
+   "浆液性囊腺瘤",
+   "粘液性囊腺瘤",
+   "粘液性囊腺癌"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q157",
+  "ch": 9,
+  "num": 157,
+  "stem": "granulosa cell tumor",
+  "options": [
+   "颗粒细胞瘤",
+   "泡膜细胞瘤",
+   "支持细胞瘤",
+   "间质细胞瘤",
+   "良性母细胞瘤"
+  ],
+  "answer": "A",
+  "orig": "A",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q158",
+  "ch": 9,
+  "num": 158,
+  "stem": "cervicitis",
+  "options": [
+   "子宫内膜炎",
+   "输卵管炎",
+   "阴道炎",
+   "子宫颈炎",
+   "子宫内膜异位症"
+  ],
+  "answer": "D",
+  "orig": "D",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q159",
+  "ch": 9,
+  "num": 159,
+  "stem": "seminoma",
+  "options": [
+   "颗粒细胞瘤",
+   "泡膜细胞瘤",
+   "支持细胞瘤",
+   "间质细胞瘤",
+   "精原细胞瘤"
+  ],
+  "answer": "E",
+  "orig": "E",
+  "disputed": false,
+  "disputedNote": ""
+ },
+ {
+  "id": "c09-q160",
+  "ch": 9,
+  "num": 160,
+  "stem": "hyperplasia of prostate",
+  "options": [
+   "子宫内膜增生",
+   "前列腺增生",
+   "乳腺增生",
+   "鳞状上皮异型增生",
+   "滋养层细胞增生"
+  ],
+  "answer": "B",
+  "orig": "B",
+  "disputed": false,
+  "disputedNote": ""
+ }
+]
